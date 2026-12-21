@@ -10,6 +10,7 @@
   var A6 = D.assignment6;
   var A7 = D.assignment7;
   var A8 = D.assignment8;
+  var MORE = D.moreAssignments || [];
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------------------------------------------------------
@@ -117,12 +118,12 @@
   var toolSet = {};
   A.systems.forEach(function (s) { s.tools.split(" & ").forEach(function (t) { toolSet[t.split(" ")[0]] = 1; }); });
   A2.tools.forEach(function (t) { toolSet[t.name] = 1; });
-  A5.tools.concat(A6.tools, A7.tools, A8.tools).forEach(function (t) { toolSet[t] = 1; });
+  [A5, A6, A7, A8].concat(MORE).reduce(function (all, a) { return all.concat(a.tools); }, []).forEach(function (t) { toolSet[t] = 1; });
 
   var heroStats = [
     { v: D.entries.length, l: "Activities logged" },
     { v: weeksLogged, l: "Weeks documented" },
-    { v: [A, A2, A3, A4, A5, A6, A7, A8].filter(Boolean).length, l: "Assignments completed" },
+    { v: [A, A2, A3, A4, A5, A6, A7, A8].concat(MORE).length, l: "Assignments completed" },
     { v: Object.keys(toolSet).length, l: "AI & testing tools used" }
   ];
   heroStats.forEach(function (s) {
@@ -422,7 +423,53 @@
   /* ---------------------------------------------------------
      Assignment switcher (01 / 02)
      --------------------------------------------------------- */
-  var picks = [$("pick-1"), $("pick-2"), $("pick-3"), $("pick-4"), $("pick-5"), $("pick-6"), $("pick-7"), $("pick-8")];
+  /** One content block of a data-driven assignment panel (see moreAssignments in data.js). */
+  function buildBlock(el, a, b) {
+    if (b.head) el.appendChild(h("h4", { class: "sub-title" + (b.first ? " sub-title--first" : ""), text: b.head }));
+    if (b.lead) el.appendChild(h("p", { class: "panel-lead", text: b.lead }));
+    if (b.quote) el.appendChild(h("blockquote", { class: "verdict" }, "“" + b.quote + "”", h("cite", { text: "From my report" })));
+    if (b.note) el.appendChild(h("p", { class: "muted small sub-after", text: b.note }));
+    var box;
+    if (b.tiles) { box = h("div", { class: "tiles" }); tileRow(box, b.tiles); el.appendChild(box); }
+    if (b.rules) { box = h("ol", { class: "rules" }); ruleList(box, b.rules); el.appendChild(box); }
+    if (b.shots) { box = h("div", { class: "shots" }); shotGrid(box, "a" + a.n, b.shots); el.appendChild(box); }
+    if (b.table) {
+      box = h("table", { class: "compare" });
+      simpleTable(box, b.table[0], b.table.slice(1));
+      el.appendChild(h("div", { class: "table-wrap", tabindex: "0", role: "region", "aria-label": b.head }, box));
+    }
+  }
+
+  /** Build the picker button and the panel of each assignment in moreAssignments. */
+  MORE.forEach(function (a, i) {
+    var id = "a" + a.n, num = pad2(a.n), latest = i === MORE.length - 1;
+    $("assignSwitch").appendChild(h("button", { class: "assign-pick", role: "tab", id: "pick-" + a.n, "aria-controls": id, "aria-selected": String(latest), tabindex: latest ? null : "-1" },
+      h("span", { class: "assign-pick__n mono" }, "Assignment " + num + " ", latest ? h("span", { class: "assign-pick__new", text: "Latest" }) : null),
+      h("span", { class: "assign-pick__t", text: a.pick }),
+      h("span", { class: "assign-pick__m", text: a.meta })));
+    var panels = a.tabs.map(function (t, k) {
+      var p = h("div", { class: "tabs__panel", role: "tabpanel", id: id + "panel-" + (k + 1), "aria-labelledby": id + "tab-" + (k + 1), tabindex: "0", hidden: k > 0 });
+      t[1].forEach(function (b) { buildBlock(p, a, b); });
+      return p;
+    });
+    $("a8").parentNode.insertBefore(h("div", { class: "assign-panel", id: id, role: "tabpanel", "aria-labelledby": "pick-" + a.n, hidden: !latest },
+      h("article", { class: "assign-hero" },
+        h("div", { class: "assign-hero__copy" },
+          h("p", { class: "mono assign-hero__kicker", text: P.wing + " · Assignment " + num }),
+          h("h3", { text: a.title }),
+          h("p", { class: "assign-hero__sub", text: a.subtitle + " · Submitted by " + P.name + ", " + P.role })),
+        h("div", { class: "assign-hero__actions" },
+          a.report ? h("a", { class: "btn btn--primary", href: a.report, target: "_blank", rel: "noopener" }, icon("file"), " Read the report ", h("span", { class: "btn__meta", text: "PDF" })) : null,
+          a.links.map(function (l) { return h("a", { class: "btn btn--ghost", href: l.href, target: "_blank", rel: "noopener" }, l.label + " ", icon("external")); }))),
+      h("div", { class: "tabs" },
+        h("div", { class: "tabs__list tabs__list--four", role: "tablist", "aria-label": "Assignment " + num + " sections" }, a.tabs.map(function (t, k) {
+          return h("button", { class: "tab", role: "tab", id: id + "tab-" + (k + 1), "aria-controls": id + "panel-" + (k + 1), "aria-selected": String(k === 0), tabindex: k ? "-1" : null },
+            h("span", { class: "tab__n", text: pad2(k + 1) }), h("span", { class: "tab__t", text: t[0] }));
+        })), panels)), $("a8"));
+    a.wired = wireTabs(id, playBars);
+  });
+
+  var picks = Array.prototype.slice.call(document.querySelectorAll("#assignSwitch .assign-pick"));
   function selectAssignment(n, focus) {
     picks.forEach(function (pk, i) {
       var on = i + 1 === n;
@@ -462,7 +509,11 @@
     else if ((m = /^#a6-([1-4])$/.exec(hash))) { selectAssignment(6); a6.select(a6.tabs[Number(m[1]) - 1]); }
     else if ((m = /^#a7-([1-4])$/.exec(hash))) { selectAssignment(7); a7.select(a7.tabs[Number(m[1]) - 1]); }
     else if ((m = /^#a8-([1-4])$/.exec(hash))) { selectAssignment(8); a8.select(a8.tabs[Number(m[1]) - 1]); }
-    else if ((m = /^#a([1-8])$/.exec(hash))) { selectAssignment(Number(m[1])); }
+    else if ((m = /^#a(\d+)-([1-4])$/.exec(hash)) && MORE.some(function (a) { return a.n === Number(m[1]); })) {
+      var more = MORE.filter(function (a) { return a.n === Number(m[1]); })[0];
+      selectAssignment(more.n); more.wired.select(more.wired.tabs[Number(m[2]) - 1]);
+    }
+    else if ((m = /^#a(\d+)$/.exec(hash)) && picks[Number(m[1]) - 1]) { selectAssignment(Number(m[1])); }
     else return false;
     $("assignment").scrollIntoView();
     return true;
@@ -1918,8 +1969,20 @@
         h("h3", { text: a.title }),
         h("p", { class: "award__text", text: a.text }),
         h("p", { class: "award__org", text: a.org }),
-        h("p", { class: "award__note hand", "aria-hidden": "true", text: "first month, first recognition" })
+        a.link ? h("p", { class: "award__actions" }, h("a", { class: "btn btn--ghost btn--sm", href: a.link.href, target: "_blank", rel: "noopener" }, a.link.label, icon("external"))) : null
       )
+    ));
+  });
+
+  D.certificates.forEach(function (c) {
+    $("certs").appendChild(h("article", { class: "award award--cert reveal" },
+      h("figure", { class: "award__frame" }, thumb("certs", c.image, c.alt, c.kind + ": " + c.title)),
+      h("div", { class: "award__body" },
+        h("p", { class: "award__k mono", text: c.kind }),
+        h("h3", { text: c.title }),
+        h("p", { class: "award__text", text: c.text }),
+        h("p", { class: "award__org", text: c.org + " · " + c.when + " · No. " + c.no }),
+        h("p", { class: "award__actions" }, h("a", { class: "btn btn--ghost btn--sm", href: c.pdf, target: "_blank", rel: "noopener" }, icon("file"), "Open the certificate", h("span", { class: "btn__meta", text: "PDF" }))))
     ));
   });
 
@@ -1928,23 +1991,23 @@
   PR.gallery.forEach(function (g) { gallery.appendChild(h("figure", { class: "shot" }, thumb("project", g[0], g[1], g[1]), h("figcaption", { text: g[1] }))); });
   $("project").appendChild(h("article", { class: "project reveal" },
     h("div", { class: "project__visual" },
-      h("figure", { class: "shot project__cover" }, thumb("project", PR.image, "Jachai web app: verification dashboard", "Jachai web app on Netlify: the verification dashboard")),
-      gallery
+      h("figure", { class: "shot project__cover" }, thumb("project", PR.image, "Jachai web app: verification dashboard", PR.imageCaption)),
+      gallery,
+      h("dl", { class: "ledger ledger--sm" }, PR.numbers.map(function (n) { return h("div", null, h("dt", { text: n[1] }), h("dd", { text: n[0] })); })),
+      h("div", { class: "project__stack" }, PR.stack.map(function (s) { return h("span", { class: "tag", text: s }); }))
     ),
     h("div", { class: "project__body" },
-      h("p", { class: "project__k mono", text: "Assignments 05 + 06 · November 2026" }),
+      h("p", { class: "project__k mono", text: PR.kicker }),
       h("h3", { lang: "en" }, PR.name),
       h("p", { class: "project__tag", text: PR.tagline }),
       h("p", { class: "project__text", text: PR.text }),
-      h("ol", { class: "project__weeks" }, PR.weeks.map(function (w, i) {
+      h("ol", { class: "project__weeks" }, PR.weeks.map(function (w) {
         return h("li", null,
           h("span", { class: "project__wk mono", text: w[0] }),
           h("div", null, h("b", { text: w[1] }), h("p", { text: w[2] }),
-            h("a", { href: "#a" + (i + 5), "data-goto": "#a" + (i + 5), class: "inline-link" }, "Assignment 0" + (i + 5) + " write-up", icon("arrow")))
+            w[3] ? h("a", { href: w[3], "data-goto": w[3], class: "inline-link" }, "Assignment " + pad2(Number(w[3].slice(2))) + " write-up", icon("arrow")) : null)
         );
       })),
-      h("dl", { class: "ledger ledger--sm" }, PR.numbers.map(function (n) { return h("div", null, h("dt", { text: n[1] }), h("dd", { text: n[0] })); })),
-      h("div", { class: "project__stack" }, PR.stack.map(function (s) { return h("span", { class: "tag", text: s }); })),
       h("div", { class: "project__links" }, PR.links.map(function (l, i) {
         return h("a", { class: "btn " + (i === 0 ? "btn--primary" : "btn--ghost") + " btn--sm", href: l.href, target: "_blank", rel: "noopener" },
           l.label, h("span", { class: "btn__meta", text: l.meta }), icon("external"));
@@ -1961,6 +2024,14 @@
       h("h3", { text: l.title }),
       h("p", { text: l.body }),
       h("div", { class: "learn__tags" }, l.tags.map(function (t) { return h("span", { class: "tag", text: t }); }))
+    ));
+  });
+
+  D.toolkit.forEach(function (g) {
+    $("toolkitGrid").appendChild(h("article", { class: "card learn reveal" },
+      h("span", { class: "learn__icon" }, icon(g.icon)),
+      h("h3", { text: g.title }),
+      h("div", { class: "learn__tags" }, g.items.map(function (t) { return h("span", { class: "tag", text: t }); }))
     ));
   });
 
@@ -2037,6 +2108,6 @@
         links.forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("href") === "#" + en.target.id); });
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
-    ["top", "about", "journey", "assignment", "achievements", "projects", "learnings", "contact"].forEach(function (id) { spy.observe($(id)); });
+    ["top", "about", "journey", "assignment", "achievements", "certificates", "projects", "learnings", "contact"].forEach(function (id) { spy.observe($(id)); });
   }
 })();

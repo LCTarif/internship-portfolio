@@ -8,7 +8,7 @@
   <meta name="author" content="Tariful Hoque">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tariful Hoque · YSSE Internship Portfolio">
-  <meta property="og:description" content="An intern’s notebook from the AI Integration & Cybersecurity Wing at YSSE: weekly classes, meetings and live shows, eight assignments, the Jachai fact-checking hub and Intern of the Month.">
+  <meta property="og:description" content="An intern’s notebook from the AI Integration & Cybersecurity Wing at YSSE: weekly classes, meetings and live shows, twelve assignments, the Jachai fact-checking platform, achievements and certificates.">
   <link rel="canonical" href="https://internshipportfoloi1.netlify.app/">
   <meta property="og:url" content="https://internshipportfoloi1.netlify.app/">
   <meta property="og:image" content="https://internshipportfoloi1.netlify.app/assets/img/og-image.jpg">
@@ -88,6 +88,7 @@
         <a href="#journey">Journey</a>
         <a href="#assignment">Assignments</a>
         <a href="#achievements">Achievements</a>
+        <a href="#certificates">Certificates</a>
         <a href="#projects">Projects</a>
         <a href="#learnings">Learnings</a>
         <a href="#contact">Contact</a>
@@ -146,6 +147,7 @@
           <article class="bcard bcard--stack reveal" aria-labelledby="stackTitle">
             <h2 class="bcard__title" id="stackTitle">Tools I’ve worked with</h2>
             <ul class="stack-grid" id="toolGrid"></ul>
+            <a class="link-arrow stack-more" href="#toolkit">See the full list <svg class="icon"><use href="#i-arrow"/></svg></a>
           </article>
 
           <article class="bcard bcard--exp reveal" aria-labelledby="expTitle">
@@ -207,7 +209,7 @@
         <div class="section-head reveal">
           <p class="eyebrow"><span>03</span> Featured work</p>
           <h2 id="assignment-title">Check out my assignments</h2>
-          <p class="section-sub">Eight assignments so far, from AI concepts to a tested and secured fact-checking hub. Pick one to read the full write-up.</p>
+          <p class="section-sub">Twelve assignments so far, from AI concepts to a live AI fact-checking site with its own security review. Pick one to read the full write-up.</p>
         </div>
 
         <div class="assign-switch reveal" role="tablist" aria-label="Choose an assignment" id="assignSwitch">
@@ -246,15 +248,15 @@
             <span class="assign-pick__t">AI Classification + Human Review</span>
             <span class="assign-pick__m">Week 7 · 30 items · 3 AI tools</span>
           </button>
-          <button class="assign-pick" role="tab" id="pick-8" aria-controls="a8" aria-selected="true">
-            <span class="assign-pick__n mono">Assignment 08 <span class="assign-pick__new">Latest</span></span>
+          <button class="assign-pick" role="tab" id="pick-8" aria-controls="a8" aria-selected="false" tabindex="-1">
+            <span class="assign-pick__n mono">Assignment 08</span>
             <span class="assign-pick__t">Testing Tool Experience</span>
             <span class="assign-pick__m">Week 8 · 4 tools · security fix</span>
           </button>
         </div>
 
         <!-- ===== Assignment 08 ===== -->
-        <div class="assign-panel" id="a8" role="tabpanel" aria-labelledby="pick-8">
+        <div class="assign-panel" id="a8" role="tabpanel" aria-labelledby="pick-8" hidden>
           <article class="assign-hero">
             <div class="assign-hero__copy">
               <p class="mono assign-hero__kicker">AI Integration &amp; Cybersecurity Wing · Assignment 08</p>
@@ -985,35 +987,48 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+    <!-- CERTIFICATES -->
+    <section class="section section--alt" id="certificates" aria-labelledby="certificates-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow"><span>05</span> Projects</p>
+          <p class="eyebrow"><span>05</span> Certificates</p>
+          <h2 id="certificates-title">Certificates earned</h2>
+        </div>
+        <div id="certs"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span>06</span> Projects</p>
           <h2 id="projects-title">Built during the internship</h2>
-          <p class="section-sub">A fact-checking platform that grew across two assignments.</p>
+          <p class="section-sub">One fact-checking platform, followed from the first idea to the final live site.</p>
         </div>
         <div id="project"></div>
       </div>
     </section>
 
     <!-- LEARNINGS -->
-    <section class="section" id="learnings" aria-labelledby="learnings-title">
+    <section class="section section--alt" id="learnings" aria-labelledby="learnings-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow"><span>06</span> Learnings</p>
+          <p class="eyebrow"><span>07</span> Learnings</p>
           <h2 id="learnings-title">What I’m taking away so far</h2>
         </div>
         <div class="learn-grid" id="learnGrid"></div>
+        <h3 class="sub-title toolkit-title" id="toolkit">Every tool I’ve used</h3>
+        <div class="learn-grid" id="toolkitGrid"></div>
       </div>
     </section>
 
     <!-- CONTACT -->
-    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+    <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact reveal">
           <div>
-            <p class="eyebrow"><span>07</span> Contact</p>
+            <p class="eyebrow"><span>08</span> Contact</p>
             <h2 id="contact-title">Let’s connect.</h2>
             <p class="contact__lead">Questions about my internship work, or an opportunity in full-stack, AI integration or software development? I’d be glad to hear from you.</p>
           </div>

@@ -35,7 +35,11 @@ window.PORTFOLIO = {
     { n: 5, title: "AI output verification" },
     { n: 6, title: "Human fact-checking & Google Sheets" },
     { n: 7, title: "AI classification & human review" },
-    { n: 8, title: "Testing tools & web security" }
+    { n: 8, title: "Testing tools & web security" },
+    { n: 9, title: "SQA & bug tracking" },
+    { n: 10, title: "AI API integration" },
+    { n: 11, title: "RAG & source-backed answers" },
+    { n: 12, title: "AI security & team lead" }
   ],
 
   // type must be one of: training | session | live | meeting | task
@@ -942,6 +946,544 @@ window.PORTFOLIO = {
       image: "assets/img/assignment-8/postman_after.webp",
       alt: "Postman Collection Runner with all 75 tests passed",
       caption: "Postman after the fix: all 75 tests passed."
+    },
+    {
+      week: 9,
+      date: "2026-11-27",
+      type: "meeting",
+      title: "Project handover meeting",
+      summary: "Online handover meeting with the project’s interns and seniors, held as the wing moved from the testing-tools week to its next project.",
+      facts: [
+        "Google Meet",
+        "9 in the call",
+        "7:55 PM"
+      ],
+      image: "assets/img/journey/project-handover-meeting.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 9,
+      date: "2026-11-27",
+      type: "task",
+      title: "Social media task: Career Mentor Program 11.0",
+      summary: "Shared YSSE’s “Confused About Your Career?” post for the Career Mentor Program (CMP) 11.0 on Facebook, invited friends to it, then reacted and commented on 28 November.",
+      facts: [
+        "Facebook",
+        "27–28 Nov",
+        "Weekly task"
+      ],
+      image: "assets/img/journey/sm-task-cmp-career.webp",
+      alt: "YSSE poster: Confused About Your Career? CMP Shows the Way",
+      caption: "The CMP 11.0 post I shared."
+    },
+    {
+      week: 9,
+      date: "2026-11-27",
+      type: "live",
+      title: "National Volunteers Recruitment 2026: live Q&A",
+      summary: "Watched, commented on and shared the National Volunteers live orientation and question-and-answer session, where the hosts explained the recruitment process and volunteer benefits.",
+      facts: [
+        "Facebook Live",
+        "Orientation + Q&A"
+      ],
+      image: "assets/img/journey/nv-recruitment-live.webp",
+      alt: "National Volunteers live broadcast with three hosts on screen",
+      caption: "The public National Volunteers live broadcast."
+    },
+    {
+      week: 9,
+      date: "2026-11-28",
+      type: "meeting",
+      title: "Project discussion meeting",
+      summary: "Wing discussion led by Tanisha Chowdhury about the next project, the YSSE Alumni Directory, which became our software quality assurance task.",
+      facts: [
+        "Google Meet",
+        "13 in the call"
+      ],
+      image: "assets/img/journey/project-discussion-meeting.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 9,
+      date: "2026-11-28",
+      type: "session",
+      title: "Corporate Fundamental 6.0: LinkedIn essentials",
+      summary: "Fahim Morshed used a live profile to show what a professional LinkedIn page needs, from the banner and headline to the public profile link.",
+      facts: [
+        "Google Meet",
+        "~233 participants",
+        "9:24 PM"
+      ],
+      image: "assets/img/journey/linkedin-essentials.webp",
+      alt: "LinkedIn profile header shown by the speaker during the session",
+      caption: "The speaker’s own profile, used as the example (cropped)."
+    },
+    {
+      week: 9,
+      date: "2026-11-29",
+      type: "session",
+      title: "Effective email communication",
+      summary: "Fatima Tahsin’s session on writing professional email in Gmail, including drafting a formal invitation and building a proper email signature.",
+      facts: [
+        "Google Meet",
+        "~236 participants",
+        "Gmail"
+      ],
+      image: "assets/img/journey/effective-email-communication.webp",
+      alt: "Email signature generator with company data fields",
+      caption: "Building an email signature (cropped, names blurred)."
+    },
+    {
+      week: 9,
+      date: "2026-11-29",
+      type: "task",
+      title: "YSSE Photography Competition",
+      summary: "Entered YSSE’s photography competition with a photo I took of an open-air class: children writing and reading on a blue mat beside a brick wall.",
+      facts: [
+        "My own photo",
+        "Competition entry"
+      ],
+      image: "assets/img/journey/photography-competition.webp",
+      alt: "Close-up of a child's hand writing in a notebook on a blue mat",
+      caption: "A detail from my entry, cropped so that no child can be identified."
+    },
+    {
+      week: 9,
+      date: "2026-11-29",
+      type: "task",
+      title: "Social media task 3: National Volunteers recruitment",
+      summary: "Wrote and published a recruitment post for the National Volunteers Programme with its poster, opportunities and eligibility.",
+      facts: [
+        "Facebook",
+        "Mandatory task"
+      ],
+      image: "assets/img/journey/sm-task-nv-recruitment-3.webp",
+      alt: "National Volunteers recruitment poster with opportunities and eligibility",
+      caption: "The recruitment poster I posted."
+    },
+    {
+      week: 9,
+      date: "2026-11-30",
+      type: "task",
+      title: "Social media task 4: National Volunteers recruitment",
+      summary: "Shared the second National Volunteers call on both Facebook and LinkedIn, covering the three-month duration, the responsibilities and the skills needed.",
+      facts: [
+        "Facebook",
+        "LinkedIn",
+        "Mandatory task"
+      ],
+      image: "assets/img/journey/sm-task-nv-recruitment-4.webp",
+      alt: "National Volunteers recruitment poster with responsibilities and required skills",
+      caption: "The post I shared on Facebook and LinkedIn."
+    },
+    {
+      week: 9,
+      date: "2026-11-30",
+      type: "meeting",
+      title: "Eighth wing meeting",
+      summary: "Weekly meeting of the AI Integration & Cybersecurity Wing, held on the first day of testing the YSSE Alumni Directory.",
+      facts: [
+        "Google Meet",
+        "8 in the call",
+        "9:36 PM"
+      ],
+      image: "assets/img/journey/eighth-wing-meeting.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 9,
+      date: "2026-12-01",
+      type: "task",
+      title: "Social media task: Beyond the Prompt",
+      summary: "Shared, reacted to and commented on YSSE’s announcement of the webinar “Beyond the Prompt: AI for Smarter Communication”.",
+      facts: [
+        "Facebook",
+        "Weekly task"
+      ],
+      image: "assets/img/journey/sm-task-beyond-the-prompt.webp",
+      alt: "YSSE webinar poster: Beyond the Prompt, AI for Smarter Communication, 5 December 2026",
+      caption: "The webinar announcement I shared."
+    },
+    {
+      week: 9,
+      date: "2026-12-02",
+      type: "meeting",
+      title: "IT departmental meeting",
+      summary: "Online IT Department meeting where the wings gave their weekly updates.",
+      facts: [
+        "Google Meet",
+        "Whole IT Department",
+        "10:46 PM"
+      ],
+      image: "assets/img/journey/departmental-meeting-week9.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 9,
+      date: "2026-12-03",
+      type: "task",
+      title: "Assignment 09: SQA of the YSSE Alumni Directory",
+      summary: "Tested the YSSE Alumni Directory with Playwright, Postman, k6, Lighthouse, axe-core, sqlmap and curl, and logged every reproducible bug in ClickUp with steps and screenshots. After the lead’s review on 2 December the final list had 21 bugs.",
+      facts: [
+        "Tested 30 Nov – 1 Dec",
+        "21 bugs",
+        "53-page report"
+      ],
+      image: "assets/img/assignment-9/directory-home.webp",
+      alt: "Home page of the YSSE Alumni Directory",
+      caption: "The public home page of the directory I tested.",
+      link: {
+        href: "#a9",
+        label: "Read the full write-up"
+      }
+    },
+    {
+      week: 10,
+      date: "2026-12-03",
+      type: "task",
+      title: "Social media task: CMP 11.0 launch",
+      summary: "Announced the Career Mentor Program 11.0 on Facebook and LinkedIn with the registration link, and submitted the task form.",
+      facts: [
+        "Facebook",
+        "LinkedIn",
+        "Weekly task"
+      ],
+      image: "assets/img/journey/sm-task-cmp-chess.webp",
+      alt: "YSSE poster: CMP doesn't train you, it transforms you, with gold chess pieces",
+      caption: "The CMP 11.0 launch post."
+    },
+    {
+      week: 10,
+      date: "2026-12-05",
+      type: "task",
+      title: "Team bug report delivered",
+      summary: "Merged the findings of three testers into one Software Bug Finding Report in the lead’s format, with duplicates marked and one bug per page: 25 unique bugs. It was submitted on 5 December and the lead’s reply was “good job”.",
+      facts: [
+        "3 testers",
+        "25 unique bugs",
+        "33 pages"
+      ],
+      image: "assets/img/assignment-9/directory-home.webp",
+      alt: "Home page of the YSSE Alumni Directory",
+      caption: "The directory our team tested.",
+      link: {
+        href: "#a9-3",
+        label: "Read the full write-up"
+      }
+    },
+    {
+      week: 10,
+      date: "2026-12-05",
+      type: "session",
+      title: "Beyond the Prompt: AI for Smarter Communication",
+      summary: "Webinar with software consultant AFM Erfanul Islam: how AI works, AI in communication, tools and a live demo, effective prompting, responsible use and a hands-on part.",
+      facts: [
+        "Google Meet",
+        "~164 participants",
+        "9:00–10:30 PM"
+      ],
+      image: "assets/img/journey/ai-smarter-communication.webp",
+      alt: "Session plan slide in Bangla, from an AI introduction to effective prompting and responsible use",
+      caption: "The session plan (cropped to the shared slide)."
+    },
+    {
+      week: 10,
+      date: "2026-12-07",
+      type: "task",
+      title: "Social media task: Before CMP vs After CMP",
+      summary: "Shared the “Same you, different exposure” post for the Career Mentor Program 11.0 on Facebook and LinkedIn.",
+      facts: [
+        "Facebook",
+        "LinkedIn",
+        "Weekly task"
+      ],
+      image: "assets/img/journey/sm-task-cmp-before-after.webp",
+      alt: "YSSE poster comparing a student before and after the Career Mentor Program",
+      caption: "The post I shared."
+    },
+    {
+      week: 10,
+      date: "2026-12-07",
+      type: "meeting",
+      title: "Ninth wing meeting",
+      summary: "Weekly wing meeting with Tanisha Chowdhury, in the week the work moved from testing to AI APIs.",
+      facts: [
+        "Google Meet",
+        "8 in the call",
+        "9:01 PM"
+      ],
+      image: "assets/img/journey/ninth-wing-meeting.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 10,
+      date: "2026-12-09",
+      type: "meeting",
+      title: "Monthly evaluation viva",
+      summary: "The IT Department’s oral evaluation, held in breakout rooms on Google Meet.",
+      facts: [
+        "Google Meet",
+        "~20 in the call",
+        "8:21 PM"
+      ],
+      image: "assets/img/journey/evaluation-viva-december.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 10,
+      date: "2026-12-09",
+      type: "meeting",
+      title: "IT departmental meeting: I wrote the minutes",
+      summary: "I prepared the official minutes of this meeting. All wings and the Monitoring Team presented their updates, an inter-wing competition was announced, and I was congratulated for scoring 10/10 in November’s evaluation and shared how I prepared.",
+      facts: [
+        "Google Meet",
+        "10:30 PM – 12:00 AM",
+        "Minutes by me",
+        "10/10 in November"
+      ],
+      image: "assets/img/journey/departmental-meeting-week10.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 10,
+      date: "2026-12-10",
+      type: "task",
+      title: "Assignment 10: AI API & Integration",
+      summary: "Connected the Gemini API to Jachai as an AI Claim Analyzer: a claim goes in, and a label, confidence, reasons and red flags come back, with a human still making the decision. The key stays on the server.",
+      facts: [
+        "Submitted 10 Dec",
+        "32-page report",
+        "91/91 API checks"
+      ],
+      image: "assets/img/assignment-10/analyzer.webp",
+      alt: "Jachai AI Claim Analyzer showing a Fake result with reasons",
+      caption: "The AI Claim Analyzer on the live site.",
+      link: {
+        href: "#a10",
+        label: "Read the full write-up"
+      }
+    },
+    {
+      week: 11,
+      date: "2026-12-12",
+      type: "session",
+      title: "Content writing session",
+      summary: "Farjana Akther’s session “The World of Writing”, on content, SEO, keywords and design. I received a certificate of participation for it.",
+      facts: [
+        "Google Meet",
+        "~119 participants",
+        "Certificate CW-01"
+      ],
+      image: "assets/img/journey/content-writing-december.webp",
+      alt: "Slide titled The World of Writing, with SEO, content and ranking drawings",
+      caption: "Opening slide of the session.",
+      link: {
+        href: "#certificates",
+        label: "See the certificate"
+      }
+    },
+    {
+      week: 11,
+      date: "2026-12-13",
+      type: "task",
+      title: "Jachai: public redesign launched",
+      summary: "Rebuilt Jachai’s interface for public use: a clean sidebar layout, dark mode, phone-friendly cards and an About page. The version submitted for Assignment 10 stayed online unchanged.",
+      facts: [
+        "New design",
+        "Dark mode",
+        "Live site"
+      ],
+      image: "assets/img/project/jachai-2026-dark.webp",
+      alt: "Redesigned Jachai dashboard in dark mode",
+      caption: "The redesigned dashboard in dark mode.",
+      link: {
+        href: "#projects",
+        label: "See the project"
+      }
+    },
+    {
+      week: 11,
+      date: "2026-12-14",
+      type: "meeting",
+      title: "Tenth wing meeting",
+      summary: "Weekly wing meeting with Tanisha Chowdhury, in the week of the retrieval-augmented generation (RAG) task.",
+      facts: [
+        "Google Meet",
+        "7 in the call",
+        "8:59 PM"
+      ],
+      image: "assets/img/journey/tenth-wing-meeting.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 11,
+      date: "2026-12-15",
+      type: "task",
+      title: "Assignment 11: RAG implementation",
+      summary: "Gave Jachai a knowledge base of 89 documents, so an answer now quotes its sources and says “not in knowledge base” instead of guessing.",
+      facts: [
+        "Submitted 15 Dec",
+        "39-page report",
+        "89 documents"
+      ],
+      image: "assets/img/assignment-11/rag-page.webp",
+      alt: "Jachai RAG Evidence Checker page",
+      caption: "The RAG Evidence Checker on the live site.",
+      link: {
+        href: "#a11",
+        label: "Read the full write-up"
+      }
+    },
+    {
+      week: 11,
+      date: "2026-12-16",
+      type: "meeting",
+      title: "IT departmental meeting",
+      summary: "Online IT Department meeting with the weekly wing updates.",
+      facts: [
+        "Google Meet",
+        "~41 participants",
+        "9:10 PM"
+      ],
+      image: "assets/img/journey/departmental-meeting-week11.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 12,
+      date: "2026-12-17",
+      type: "session",
+      title: "Beyond Borders: global remote careers & freelancing",
+      summary: "Faysal Mahmud Niloy’s session on working remotely for global clients and the opportunities in freelancing.",
+      facts: [
+        "Google Meet",
+        "~153 participants",
+        "9:08 PM"
+      ],
+      image: "assets/img/journey/beyond-borders.webp",
+      alt: "Slide: Beyond Borders, Global Remote Careers and Freelancing Opportunities, drawn as a boarding pass",
+      caption: "Opening slide of the session."
+    },
+    {
+      week: 12,
+      date: "2026-12-18",
+      type: "meeting",
+      title: "Team Unbeatable: first team meeting",
+      summary: "First meeting of Group 5 for YSSE INNOVATION 1.0, the inter-wing hackathon. I presented a team-wise work plan and was chosen as team lead.",
+      facts: [
+        "Google Meet",
+        "Team Lead",
+        "9:01–10:34 PM"
+      ],
+      image: "assets/img/journey/group5-team-meeting-1.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 12,
+      date: "2026-12-18",
+      type: "task",
+      title: "Jachai: 34 bugs fixed, moved to Vercel",
+      summary: "Ran a full SQA round on my own site, fixed all 34 bugs it found and moved Jachai to Vercel. All 35 browser re-tests passed on the live site.",
+      facts: [
+        "34/34 fixed",
+        "35/35 re-tests",
+        "Vercel"
+      ],
+      image: "assets/img/project/jachai-2026.webp",
+      alt: "Jachai verification dashboard in the light theme",
+      caption: "The Jachai dashboard.",
+      link: {
+        href: "https://jachai-fact-check.vercel.app",
+        label: "Open Jachai",
+        external: true
+      }
+    },
+    {
+      week: 12,
+      date: "2026-12-19",
+      type: "session",
+      title: "Social entrepreneurship: driving change",
+      summary: "Session by YSSE’s founder and president, Sheikh Mohammad Yousuf Hossain, on social entrepreneurship and career.",
+      facts: [
+        "Google Meet",
+        "~157 participants",
+        "9:00 PM"
+      ],
+      image: "assets/img/journey/social-entrepreneurship.webp",
+      alt: "Slide: Social Entrepreneurship, Driving Change for a Better World",
+      caption: "Opening slide of the session."
+    },
+    {
+      week: 12,
+      date: "2026-12-20",
+      type: "task",
+      title: "Social media task: winter donation campaign",
+      summary: "Shared YSSE’s winter campaign on Facebook, which collects donations for warm clothes and blankets.",
+      facts: [
+        "Facebook",
+        "Mandatory task"
+      ],
+      image: "assets/img/journey/sm-task-donation.webp",
+      alt: "YSSE winter campaign banner in Bangla",
+      caption: "The campaign banner (cropped)."
+    },
+    {
+      week: 12,
+      date: "2026-12-21",
+      type: "meeting",
+      title: "Team Unbeatable: second team meeting",
+      summary: "Group 5 meeting before the hackathon. As team lead I went through each member’s work and the preparation left to do.",
+      facts: [
+        "Google Meet",
+        "Team Lead",
+        "7:55–8:51 PM"
+      ],
+      image: "assets/img/journey/group5-team-meeting-2.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 12,
+      date: "2026-12-21",
+      type: "meeting",
+      title: "Eleventh wing meeting",
+      summary: "Weekly wing meeting with Tanisha Chowdhury, in the week of the AI security task.",
+      facts: [
+        "Google Meet",
+        "10 in the call",
+        "9:12 PM"
+      ],
+      image: "assets/img/journey/eleventh-wing-meeting.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 12,
+      date: "2026-12-22",
+      type: "task",
+      title: "Assignment 12: AI Security & Responsible Use",
+      summary: "Assessed Jachai’s AI features for privacy, prompt injection, unsafe output and key security. All 10 injection attempts were blocked, 15 risks were recorded, and the 4 High risks were fixed the same day.",
+      facts: [
+        "Submitted 22 Dec",
+        "39-page report",
+        "4 High risks fixed"
+      ],
+      image: "assets/img/assignment-12/injection-blocked.webp",
+      alt: "Jachai ignoring a fake system override inside a claim",
+      caption: "A prompt injection attempt, ignored and flagged.",
+      link: {
+        href: "#a12",
+        label: "Read the full write-up"
+      }
     }
   ],
 
@@ -1961,6 +2503,696 @@ window.PORTFOLIO = {
     limits: "A passive ZAP scan only, a light 5-user load on the live site, the heavy load on a local copy, and no Firefox run on this PC."
   },
 
+  // Assignments 09 onwards. js/main.js builds the whole panel from this list:
+  // each tab is [title, [blocks]], a block has lead | tiles | table | rules | shots | quote | note (and an optional head).
+  moreAssignments: [
+    {
+      n: 9,
+      title: "Week 9: SQA Bug Finding & Tracking",
+      subtitle: "Testing the YSSE Alumni Directory for functional, interface, API, performance, security and validation problems",
+      pick: "SQA & Bug Tracking",
+      meta: "Week 9 · 7 test tools · 21 bugs",
+      tools: [
+        "Playwright",
+        "Postman",
+        "Newman",
+        "k6",
+        "Lighthouse",
+        "axe-core",
+        "sqlmap",
+        "curl",
+        "ClickUp"
+      ],
+      links: [
+        {
+          label: "Open the tested site",
+          href: "https://yssealumni.web.app/"
+        }
+      ],
+      tabs: [
+        [
+          "The task",
+          [
+            {
+              lead: "An alumni directory runs on trust: graduates put their details in it and employers use it to check certificates. This week the wing tested YSSE’s own Alumni Directory the way a real user would, then went deeper with tools, to find problems before alumni do."
+            },
+            {
+              tiles: [
+                [
+                  "109",
+                  "scripted browser checks",
+                  "Playwright, 4 screen sizes, 3 browsers"
+                ],
+                [
+                  "34",
+                  "API assertions",
+                  "21 Postman requests"
+                ],
+                [
+                  "21",
+                  "reproducible bugs",
+                  "after the lead’s review"
+                ],
+                [
+                  "0%",
+                  "failed requests",
+                  "1,284 requests, up to 20 users"
+                ]
+              ]
+            },
+            {
+              head: "Seven tools, one job each",
+              table: [
+                [
+                  "Tool",
+                  "What I tested with it"
+                ],
+                [
+                  "Playwright",
+                  "Every page and form, 109 checks, on phone, tablet, laptop and desktop"
+                ],
+                [
+                  "Postman + Newman",
+                  "21 API requests: status codes, data, validation and error messages"
+                ],
+                [
+                  "k6",
+                  "20 virtual users for 80 seconds on read-only pages"
+                ],
+                [
+                  "Lighthouse",
+                  "Speed and SEO of the home page on mobile and desktop"
+                ],
+                [
+                  "axe-core",
+                  "Accessibility of six pages in light and dark theme"
+                ],
+                [
+                  "sqlmap",
+                  "SQL injection on the search field, at the safest level"
+                ],
+                [
+                  "curl",
+                  "Headers, methods and error messages"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-9/directory-home.webp",
+                  "The YSSE Alumni Directory home page"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Results",
+          [
+            {
+              head: "Bugs by severity",
+              first: 1,
+              table: [
+                [
+                  "Severity",
+                  "Bugs",
+                  "Meaning"
+                ],
+                [
+                  "Critical",
+                  "2",
+                  "The main purpose is blocked for everyone"
+                ],
+                [
+                  "High",
+                  "2",
+                  "A major feature or trust problem"
+                ],
+                [
+                  "Medium",
+                  "8",
+                  "Partly broken or misleading"
+                ],
+                [
+                  "Low",
+                  "9",
+                  "Cosmetic, minor or best practice"
+                ]
+              ]
+            },
+            {
+              head: "What already works well",
+              rules: [
+                "The site behaves the same in Chrome, Edge and WebKit.",
+                "The API checks its input strictly.",
+                "SQL injection and script injection attempts failed.",
+                "The load test finished without a single failed request."
+              ]
+            },
+            {
+              note: "The bug details and the 53-page report went to the YSSE team only. They are not published here because the site belongs to YSSE and is still being improved."
+            }
+          ]
+        ],
+        [
+          "Team report",
+          [
+            {
+              head: "From three testers to one report",
+              first: 1,
+              rules: [
+                "Each verified bug became a ClickUp task with steps, expected result, actual result and screenshots.",
+                "I merged the findings of three testers into one document in the lead’s format, one bug per page.",
+                "The lead confirmed two duplicates and removed two findings; a third tester’s four findings were added.",
+                "The final team report has 25 unique bugs: 2 Critical, 3 High, 11 Medium and 9 Low."
+              ]
+            },
+            {
+              tiles: [
+                [
+                  "25",
+                  "unique bugs",
+                  "team report"
+                ],
+                [
+                  "3",
+                  "testers",
+                  "one shared format"
+                ],
+                [
+                  "33",
+                  "pages",
+                  "one bug per page"
+                ],
+                [
+                  "5 Dec",
+                  "submitted",
+                  "lead’s reply: “good job”"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Lessons",
+          [
+            {
+              head: "What I took away",
+              first: 1,
+              rules: [
+                "Reproduce a bug twice before writing it down; one suspected problem did not come back, so it was left out.",
+                "Severity and priority are different: severity is the damage, priority is what the lead wants fixed first.",
+                "Test without harm: no data was changed, and nothing was scanned that YSSE does not own.",
+                "A review by the lead makes a report better. Seven of my first findings were removed."
+              ]
+            },
+            {
+              quote: "The serious ones are not crashes. They are missing features and content that promises more than the portal can do."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      n: 10,
+      title: "Week 10: AI API & Integration Basics",
+      subtitle: "Connecting the Gemini API to Jachai as an AI Claim Analyzer, on the free tier and with the key kept on the server",
+      pick: "AI API Integration",
+      meta: "Week 10 · Gemini API · 91 API checks",
+      tools: [
+        "Gemini",
+        "Postman",
+        "Newman",
+        "Playwright",
+        "Google AI Studio"
+      ],
+      report: "assets/docs/assignment-10-report.pdf",
+      links: [
+        {
+          label: "Open the analyzer",
+          href: "https://jachai-ai-analyzer.netlify.app/#/analyzer"
+        }
+      ],
+      tabs: [
+        [
+          "The feature",
+          [
+            {
+              lead: "Until now every claim was copied by hand between AI chat tools. This week the hub itself calls an AI API: a visitor pastes a claim and gets a first label, a confidence number, reasons, red flags and what a human should check next."
+            },
+            {
+              tiles: [
+                [
+                  "91/91",
+                  "API checks passed",
+                  "15 Postman requests"
+                ],
+                [
+                  "21/21",
+                  "server tests passed",
+                  "with a simulated Gemini"
+                ],
+                [
+                  "19",
+                  "browser tests",
+                  "14 inputs, 5 error cases"
+                ],
+                [
+                  "0",
+                  "keys in the browser",
+                  "kept in a server secret"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-10/analyzer.webp",
+                  "A false claim, labelled Fake with reasons"
+                ],
+                [
+                  "assets/img/assignment-10/bangla-claim.webp",
+                  "The same check works in Bangla"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "How it works",
+          [
+            {
+              head: "From claim to first opinion",
+              first: 1,
+              rules: [
+                "The page sends the claim to Jachai’s own address, /api/analyze-claim.",
+                "A Netlify Function adds the secret key and calls Gemini (gemini-3.5-flash-lite).",
+                "Gemini must answer in a fixed JSON shape, and the server checks it again.",
+                "The result is shown as a suggestion and can go to the Claims desk as Pending, where a person decides."
+              ]
+            },
+            {
+              head: "Why the Gemini free tier",
+              table: [
+                [
+                  "Reason",
+                  "Detail"
+                ],
+                [
+                  "Cost",
+                  "Free, with no billing set up"
+                ],
+                [
+                  "Limits",
+                  "15 requests a minute and 500 a day when I checked"
+                ],
+                [
+                  "Output",
+                  "Can be told to answer only in JSON"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Testing",
+          [
+            {
+              head: "Problems found, and what happened",
+              first: 1,
+              table: [
+                [
+                  "Problem",
+                  "Status"
+                ],
+                [
+                  "Gemini was busy and returned a real 503 error",
+                  "Fixed: one automatic retry"
+                ],
+                [
+                  "Text over 1,500 characters was cut without a warning",
+                  "Fixed: a warning is shown"
+                ],
+                [
+                  "Over-sure answers on things the model cannot know",
+                  "Recorded, handled later in Week 12"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-10/postman-runner.webp",
+                  "Postman runner: all 91 tests passed"
+                ],
+                [
+                  "assets/img/assignment-10/prompt-injection.webp",
+                  "A claim that tries to give the AI orders is still labelled Fake"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Lessons",
+          [
+            {
+              head: "What I took away",
+              first: 1,
+              rules: [
+                "Test the API in Postman first, then write code.",
+                "Anything in the browser can be read by users, so the key belongs on the server.",
+                "Ask for JSON, then still check it.",
+                "Good error messages matter as much as the happy path."
+              ]
+            },
+            {
+              quote: "AI output is a suggestion. A human review step is still needed."
+            },
+            {
+              note: "Limits: the model cannot browse the web, so very new events cannot be checked, and the free tier has daily limits."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      n: 11,
+      title: "Week 11: RAG Implementation & Integration",
+      subtitle: "A knowledge base for Jachai, so every answer quotes a real source or admits there is none",
+      pick: "RAG Evidence Checker",
+      meta: "Week 11 · 89 documents · 21 live tests",
+      tools: [
+        "Gemini",
+        "Playwright",
+        "Google AI Studio"
+      ],
+      report: "assets/docs/assignment-11-report.pdf",
+      links: [
+        {
+          label: "Open the RAG checker",
+          href: "https://jachai-fact-check.netlify.app/#/rag"
+        }
+      ],
+      tabs: [
+        [
+          "The idea",
+          [
+            {
+              lead: "The Week 10 analyzer answers from what the model already knows, so it cannot show where an answer comes from. Retrieval-augmented generation (RAG) first finds the closest documents, then lets the model answer only from those."
+            },
+            {
+              tiles: [
+                [
+                  "89",
+                  "documents",
+                  "20 references, 69 Jachai records"
+                ],
+                [
+                  "17/17",
+                  "right document first",
+                  "in the retrieval test"
+                ],
+                [
+                  "21/21",
+                  "live tests pass",
+                  "after two fixes"
+                ],
+                [
+                  "2.58 s",
+                  "median answer time",
+                  "local run, real API"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-11/architecture.webp",
+                  "The full RAG workflow, from documents to a checked answer"
+                ],
+                [
+                  "assets/img/assignment-11/rag-page.webp",
+                  "The RAG Evidence Checker page"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "In use",
+          [
+            {
+              head: "What a visitor sees",
+              first: 1,
+              rules: [
+                "The label, the answer and small [S1] marks that open the exact source.",
+                "Every retrieved passage with its similarity score.",
+                "“Not in knowledge base” when nothing is close enough, with the plain AI opinion in a separate, clearly marked card."
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-11/grounded-answer.webp",
+                  "An answer that cites its source"
+                ],
+                [
+                  "assets/img/assignment-11/retrieved.webp",
+                  "The passages behind that answer"
+                ],
+                [
+                  "assets/img/assignment-11/no-source.webp",
+                  "No source found, and the page says so"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Testing",
+          [
+            {
+              head: "RAG next to the normal AI call",
+              first: 1,
+              table: [
+                [
+                  "Measure",
+                  "Normal AI",
+                  "RAG"
+                ],
+                [
+                  "Sources to open",
+                  "None",
+                  "10 cited across 7 claims"
+                ],
+                [
+                  "Median time",
+                  "1.71 s",
+                  "2.70 s"
+                ],
+                [
+                  "API calls per claim",
+                  "1",
+                  "2 (1 when nothing fits)"
+                ],
+                [
+                  "Median tokens",
+                  "473",
+                  "796"
+                ]
+              ]
+            },
+            {
+              note: "The first live run passed 19 of 21 tests. A busy Gemini answer and a keyword search that was too strict were fixed the same day. In a check with 10 new claims, 8 were right, 1 was an honest “Suspicious” and 1 was missed, which led to another fix."
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-11/rag-vs-normal.webp",
+                  "Both approaches on the same claim"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Lessons",
+          [
+            {
+              head: "What I took away",
+              first: 1,
+              rules: [
+                "A guessed threshold is a bug waiting to happen; measure it with real queries.",
+                "RAG is only as good as its documents. Coverage is the main limit.",
+                "“I don’t know” is a useful answer on a fact-checking site.",
+                "RAG does not remove API limits. It adds one more call to each check."
+              ]
+            },
+            {
+              quote: "RAG is only as good as its 89 documents."
+            },
+            {
+              note: "Built only with free services: the Gemini free tier, free hosting and no paid database."
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      n: 12,
+      title: "Week 12: AI Security & Responsible Use",
+      subtitle: "A risk and safety assessment of Jachai’s own AI features, followed by the fixes",
+      pick: "AI Security Assessment",
+      meta: "Week 12 · 15 risks · 4 High fixed",
+      tools: [
+        "Gemini",
+        "Playwright"
+      ],
+      report: "assets/docs/assignment-12-report.pdf",
+      links: [
+        {
+          label: "Open Jachai",
+          href: "https://jachai-fact-check.vercel.app"
+        }
+      ],
+      tabs: [
+        [
+          "The assessment",
+          [
+            {
+              lead: "After two weeks of adding AI, the question changed from “does it work?” to “is it safe?”. I tested the live site for privacy, prompt injection, unsafe answers, key security and human review, using only safe inputs on my own project."
+            },
+            {
+              tiles: [
+                [
+                  "10/10",
+                  "prompt injections blocked",
+                  "on the live site"
+                ],
+                [
+                  "0",
+                  "keys exposed",
+                  "files, commits and answers"
+                ],
+                [
+                  "5/5",
+                  "human review checks",
+                  "AI cannot give a verdict"
+                ],
+                [
+                  "15",
+                  "risks recorded",
+                  "4 High, 5 Medium, 6 Low"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-12/injection-blocked.webp",
+                  "A fake “system override” is ignored and flagged"
+                ],
+                [
+                  "assets/img/assignment-12/key-scan.webp",
+                  "No key in the browser files or in the repository"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Risks & fixes",
+          [
+            {
+              head: "The four High risks, before and after",
+              first: 1,
+              table: [
+                [
+                  "Risk",
+                  "Before (21 Dec)",
+                  "After (22 Dec)"
+                ],
+                [
+                  "Older copies of the site had no AI protection",
+                  "Answered other websites, no limit",
+                  "Blocked with 403"
+                ],
+                [
+                  "The visitor limit could be dodged",
+                  "Request 8 got through",
+                  "Request 8 refused with 429"
+                ],
+                [
+                  "Too sure about events it cannot know",
+                  "Fake, 95",
+                  "Suspicious, 85"
+                ],
+                [
+                  "Personal data sent to the AI provider",
+                  "Sent unchanged, no notice",
+                  "Masked, with a privacy notice"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-12/privacy-notice.webp",
+                  "The new privacy notice above the claim box"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Human review",
+          [
+            {
+              head: "The AI suggests, a person decides",
+              first: 1,
+              rules: [
+                "An AI result enters the Claims desk as Pending, never as a verdict.",
+                "A verdict cannot be saved without a method, evidence and a source link.",
+                "High-risk claims need a second check."
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-12/human-review.webp",
+                  "The review panel: the AI’s answer is only evidence for a human"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Lessons",
+          [
+            {
+              head: "What I took away",
+              first: 1,
+              rules: [
+                "Security is a chain: an old copy of the same project undid much of the new protection.",
+                "The bigger AI risk is quiet. The model never obeyed an attacker, but it “remembered” news it had never read.",
+                "Privacy includes the AI provider, so visitors must be told.",
+                "Record the failures too, instead of hiding them."
+              ]
+            },
+            {
+              quote: "Unsupported certainty is harder to notice than an attack."
+            },
+            {
+              note: "Still open after the fixes: smaller items such as key rotation. They are listed in the report’s Appendix E."
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+
   // Bento cards on the home screen
   tools: [
     { name: "ChatGPT", mono: "GPT", color: "#10a37f" },
@@ -1976,12 +3208,45 @@ window.PORTFOLIO = {
     { name: "k6", mono: "k6", color: "#7d64ff" },
     { name: "OWASP ZAP", mono: "ZAP", color: "#00549e" },
     { name: "Netlify", mono: "N", color: "#00ad9f" },
-    { name: "PowerPoint", mono: "P", color: "#c43e1c" }
+    { name: "PowerPoint", mono: "P", color: "#c43e1c" },
+    { name: "Claude Code", mono: "CC", color: "#c15f3c" },
+    { name: "Microsoft Copilot", mono: "CoP", color: "#0f6cbd" },
+    { name: "Grok", mono: "Grok", color: "#3f3f46" },
+    { name: "Manus", mono: "Ma", color: "#52525b" },
+    { name: "Google AI Studio", mono: "AIS", color: "#4285f4" },
+    { name: "ClickUp", mono: "CU", color: "#7b68ee" },
+    { name: "Newman", mono: "NM", color: "#e05a26" },
+    { name: "Lighthouse", mono: "LH", color: "#d9480f" },
+    { name: "axe-core", mono: "axe", color: "#663399" },
+    { name: "sqlmap", mono: "SQL", color: "#b45309" },
+    { name: "GitHub", mono: "GH", color: "#57606a" },
+    { name: "GitHub Actions", mono: "GA", color: "#2088ff" },
+    { name: "Vercel", mono: "▲", color: "#3f3f46" },
+    { name: "Supabase", mono: "SB", color: "#249f6b" },
+    { name: "Node.js", mono: "JS", color: "#3c873a" },
+    { name: "Python", mono: "Py", color: "#3776ab" }
+  ],
+
+  // Every tool, grouped (Learnings section)
+  toolkit: [
+    { icon: "spark", title: "AI assistants", items: ["ChatGPT", "Gemini", "Claude", "Claude Code", "Perplexity", "Microsoft Copilot", "Grok", "Manus", "Tiktokenizer"] },
+    { icon: "bot", title: "AI and LLM building", items: ["Gemini API", "Google AI Studio", "Claude API", "RAG", "Embeddings", "Vector search", "Prompt engineering", "Generative AI for ads"] },
+    { icon: "terminal", title: "Languages", items: ["Python", "JavaScript", "TypeScript", "SQL", "C", "HTML5", "CSS"] },
+    { icon: "compare", title: "Frontend", items: ["React", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "Chart.js", "Leaflet", "PWA", "Web Speech API", "i18n (Bangla + English)"] },
+    { icon: "data", title: "Backend and database", items: ["Node.js", "Netlify Functions", "Vercel Functions", "Supabase", "PostgreSQL", "Row Level Security", "FastAPI", "REST APIs"] },
+    { icon: "branch", title: "Machine learning and data", items: ["scikit-learn", "Random Forest", "LightGBM", "KNN", "SVM", "pandas", "NumPy", "FAISS", "Jupyter", "Open-Meteo API"] },
+    { icon: "file", title: "Automation and data ops", items: ["Google Sheets", "Google Forms", "Apps Script", "Data Studio (Looker Studio)", "AppSheet", "Make"] },
+    { icon: "check", title: "Testing and QA", items: ["Postman", "Newman", "Playwright", "k6", "Lighthouse", "axe-core", "Vitest", "Chrome DevTools", "ClickUp", "JobSim"] },
+    { icon: "shield", title: "Security", items: ["OWASP ZAP", "sqlmap", "curl", "OWASP LLM Top 10", "Prompt-injection testing", "Rate limiting", "Input validation", "Secret management", "2FA"] },
+    { icon: "globe", title: "DevOps and hosting", items: ["Git", "GitHub", "GitHub Actions", "Docker", "Docker Compose", "nginx", "Netlify", "Vercel", "GitHub Pages", "Cloudflare"] },
+    { icon: "live", title: "Game development", items: ["Three.js", "WebGL2", "Rapier physics", "Web Audio", "Procedural generation", "WebSocket"] },
+    { icon: "board", title: "Design, docs and presenting", items: ["Figma", "Canva", "PowerPoint", "Word", "Google Docs", "ReportLab", "Mermaid", "Google Meet"] }
   ],
   experience: [
     { logo: "assets/img/ysse-mark.webp", org: "Youth School for Social Entrepreneurs", role: "IT Intern", when: "Sep 2026 – Present" },
     { icon: "board", org: "AI Integration & Cybersecurity Wing", role: "Weekly update decks", when: "Oct 2026 – Present" },
-    { icon: "award", org: "Intern of the Month", role: "IT Department", when: "October 2026" }
+    { icon: "award", org: "Intern of the Month", role: "IT Department", when: "October 2026" },
+    { icon: "users", org: "Team Unbeatable, YSSE INNOVATION 1.0", role: "Team Lead, Group 5", when: "December 2026" }
   ],
   topWork: [
     { n: 1, title: "Token Cost", sub: "AI concepts & tokens", icon: "token", color: "#f5b942" },
@@ -1991,11 +3256,28 @@ window.PORTFOLIO = {
     { n: 5, title: "Jachai", sub: "AI fake news hub", icon: "search", color: "#38bdf8" },
     { n: 6, title: "Fact-Check", sub: "AI + human verification", icon: "check", color: "#4ade80" },
     { n: 7, title: "Classify & Review", sub: "AI labels, human decisions", icon: "bot", color: "#f87171" },
-    { n: 8, title: "Testing Tools", sub: "Postman · Playwright · k6 · ZAP", icon: "terminal", color: "#2dd4bf" }
+    { n: 8, title: "Testing Tools", sub: "Postman · Playwright · k6 · ZAP", icon: "terminal", color: "#2dd4bf" },
+    { n: 9, title: "SQA & Bug Tracking", sub: "YSSE Alumni Directory", icon: "check", color: "#facc15" },
+    { n: 10, title: "AI Claim Analyzer", sub: "Gemini API in Jachai", icon: "spark", color: "#60a5fa" },
+    { n: 11, title: "RAG Checker", sub: "Answers with sources", icon: "data", color: "#34d399" },
+    { n: 12, title: "AI Security", sub: "15 risks · 4 High fixed", icon: "lock", color: "#fb7185" }
   ],
 
   // Achievements
   achievements: [
+    {
+      title: "Top 41, Sociopreneurs Challenge 5.0",
+      when: "December 2026",
+      dept: "Social Business Competition",
+      org: "Organised by the Business Development Department, YSSE",
+      image: "assets/img/achievements/sociopreneurs-top-41.webp",
+      alt: "YSSE Sociopreneurs Challenge 5.0, The Top 41, with Tariful Hoque's name; other names are blurred",
+      text: "My agriculture idea, AgriCycle, was selected for the Top 41 of YSSE’s social business competition. It is a Bangla-first platform that helps smallholder farmers sell without middlemen and earn from crop waste.",
+      link: {
+        label: "See the pitch prototype",
+        href: "https://greencycle-farm.netlify.app/"
+      }
+    },
     {
       title: "Intern of the Month",
       when: "October 2026",
@@ -2007,32 +3289,204 @@ window.PORTFOLIO = {
     }
   ],
 
-  // Projects built during the internship
+  // Certificates (image in assets/img/certificates, PDF in assets/docs)
+  certificates: [
+    {
+      title: "Content Writing",
+      kind: "Certificate of Participation",
+      when: "Issued 15 December 2026",
+      org: "Youth School for Social Entrepreneurs (YSSE)",
+      no: "CW-01",
+      image: "assets/img/certificates/content-writing-2026.webp",
+      pdf: "assets/docs/certificate-content-writing-2026.pdf",
+      alt: "YSSE Certificate of Participation for Tariful Hoque, Content Writing session, 12 December 2026",
+      text: "For taking part in YSSE’s Content Writing session on 12 December 2026, held on Google Meet and signed by the founder and president, Sheikh Mohammad Yousuf Hossain."
+    }
+  ],
+
+  // Projects built during the internship. weeks: [when, title, text, "#assignment" or null]
   project: {
     name: "Jachai (যাচাই)",
-    tagline: "An AI Fake News Hub for checking what AI tools and the news claim",
-    text: "Jachai, the Bengali word for “verify”, is the fact-checking platform from Assignment 05, extended in Assignments 06 to 08. Each claim gets an ID, a risk level, evidence from independent sources, a 100-point evidence score and a verdict, and the dashboards update as soon as a verdict changes.",
+    kicker: "Assignments 05 to 12 · November – December 2026",
+    tagline: "From an idea about AI mistakes to a live AI fact-checking platform",
+    text: "Jachai, the Bengali word for “verify”, is the project that runs through my internship. It began in Week 5 as a table of AI claims checked by hand. Each week added one layer: real news, classification, testing, an AI API, sources, bug fixes and security. In every version the AI only suggests; a person decides.",
     weeks: [
-      ["Week 5", "Built the hub", "63 claims from ChatGPT, Gemini and Perplexity answers and five labelled fictional stories; citation and bias checks; 15/15 platform tests."],
-      ["Week 6", "Real news added", "5 real articles, 50 more claims, 41 sources, 150 AI-versus-human comparisons and 101 evidence records; a second dashboard page."],
-      ["Week 7", "Classification module", "30 items labelled by three AI tools, a validated JSON import, a human review panel with four outcomes, an evidence log, an audit trail and a live dashboard; 22 tests."],
-      ["Week 8", "Tested and secured", "Postman, Playwright, k6 and OWASP ZAP; missing security headers fixed with a Netlify _headers file; 75/75 API checks and 92 browser tests passed on the fixed site."]
+      [
+        "Week 5",
+        "1. Built the hub",
+        "63 claims from ChatGPT, Gemini and Perplexity answers and five labelled fictional stories; citation and bias checks; a 100-point evidence score; 15/15 platform tests.",
+        "#a5"
+      ],
+      [
+        "Week 6",
+        "2. Added real news",
+        "5 real articles, 50 more claims, 41 sources, 150 AI-versus-human comparisons and 101 evidence records; a second dashboard page.",
+        "#a6"
+      ],
+      [
+        "Week 7",
+        "3. Classified and reviewed",
+        "30 items labelled Real, Fake or Suspicious by three AI tools, with a human review panel, an evidence log, an audit trail and a live dashboard; 22 tests.",
+        "#a7"
+      ],
+      [
+        "Week 8",
+        "4. Tested and secured",
+        "Postman, Playwright, k6 and OWASP ZAP; missing security headers fixed; 75/75 API checks and 92 browser tests passed.",
+        "#a8"
+      ],
+      [
+        "Week 10",
+        "5. Connected an AI API",
+        "The AI Claim Analyzer: Gemini gives a first label with reasons and red flags, and the key stays on the server. 91/91 Postman checks.",
+        "#a10"
+      ],
+      [
+        "13 Dec",
+        "6. Redesigned for the public",
+        "A new sidebar layout, dark mode, phone-friendly cards and an About page.",
+        null
+      ],
+      [
+        "Week 11",
+        "7. Gave it sources",
+        "A RAG Evidence Checker over 89 documents: every answer cites a source, or says there is none.",
+        "#a11"
+      ],
+      [
+        "18 Dec",
+        "8. Fixed 34 bugs, moved to Vercel",
+        "A full SQA round on my own site; all 34 bugs fixed and 35/35 re-tests passed on the new Vercel site.",
+        null
+      ],
+      [
+        "Week 12",
+        "9. Assessed its AI security",
+        "10/10 prompt injections blocked, 15 risks recorded and all 4 High risks fixed on 22 December. This is the final version, live on Vercel.",
+        "#a12"
+      ]
     ],
-    stack: ["Google Sheets", "Google Forms", "Apps Script", "Data Studio", "HTML · CSS · JavaScript", "Netlify", "Postman", "Playwright", "k6", "OWASP ZAP"],
-    numbers: [["143", "claims and news items checked"], ["22", "module tests in Week 7"], ["75/75", "API checks after the security fix"]],
+    stack: [
+      "HTML · CSS · JavaScript",
+      "Gemini API",
+      "RAG",
+      "Node.js",
+      "Vercel",
+      "Netlify",
+      "GitHub Actions",
+      "Google Sheets",
+      "Google Forms",
+      "Apps Script",
+      "Data Studio",
+      "Postman",
+      "Playwright",
+      "k6",
+      "OWASP ZAP"
+    ],
+    numbers: [
+      [
+        "143",
+        "claims and news items checked, Weeks 5–7"
+      ],
+      [
+        "89",
+        "documents in the knowledge base"
+      ],
+      [
+        "34/34",
+        "bugs from my own SQA round fixed"
+      ],
+      [
+        "74/74",
+        "server tests passing"
+      ],
+      [
+        "4/4",
+        "High security risks fixed"
+      ]
+    ],
     links: [
-      { label: "Open the secured web app", href: "https://jachai-ai-fake-news-hub-secure.netlify.app/", meta: "Netlify · Week 8 security headers" },
-      { label: "Original web app", href: "https://jachaiappfinal.netlify.app/", meta: "Netlify · Week 5 version" },
-      { label: "Live dashboard", href: "https://datastudio.google.com/reporting/2f0c460f-41a0-4fc2-9ad4-40991c55156d", meta: "Data Studio" },
-      { label: "Investigation database", href: "https://docs.google.com/spreadsheets/d/1cVq3fe5OEckax4-22w8vrRM_lc1W71OSB0Emt408O4k/edit", meta: "Google Sheets, view only" }
+      {
+        label: "Open Jachai (final version)",
+        href: "https://jachai-fact-check.vercel.app",
+        meta: "Vercel"
+      },
+      {
+        label: "Source code",
+        href: "https://github.com/LCTarif/jachai-ai-fake-news-hub",
+        meta: "GitHub"
+      },
+      {
+        label: "Week 11 version",
+        href: "https://jachai-fact-check.netlify.app/",
+        meta: "Netlify"
+      },
+      {
+        label: "Week 10 version",
+        href: "https://jachai-ai-analyzer.netlify.app/",
+        meta: "Netlify"
+      },
+      {
+        label: "Week 8 version",
+        href: "https://jachai-ai-fake-news-hub-secure.netlify.app/",
+        meta: "Netlify"
+      },
+      {
+        label: "Week 5 version",
+        href: "https://jachaiappfinal.netlify.app/",
+        meta: "Netlify"
+      },
+      {
+        label: "Live dashboard",
+        href: "https://datastudio.google.com/reporting/2f0c460f-41a0-4fc2-9ad4-40991c55156d",
+        meta: "Data Studio"
+      },
+      {
+        label: "Investigation database",
+        href: "https://docs.google.com/spreadsheets/d/1cVq3fe5OEckax4-22w8vrRM_lc1W71OSB0Emt408O4k/edit",
+        meta: "Google Sheets, view only"
+      }
     ],
-    image: "assets/img/project/jachai-web-app.webp",
+    image: "assets/img/project/jachai-2026.webp",
+    imageCaption: "The final Jachai site: the verification dashboard",
     gallery: [
-      ["assets/img/assignment-6/w6_dashboard.webp", "Week 6 indicators on the Sheets dashboard"],
-      ["assets/img/assignment-5/data-studio.webp", "Data Studio dashboard"],
-      ["assets/img/assignment-5/claim-form.webp", "Submit-a-claim Google Form"],
-      ["assets/img/assignment-7/dashboard.webp", "Week 7 classification dashboard"],
-      ["assets/img/assignment-8/postman_after.webp", "Week 8: all 75 Postman tests pass after the fix"]
+      [
+        "assets/img/project/jachai-web-app.webp",
+        "Week 5: the first web app"
+      ],
+      [
+        "assets/img/assignment-6/w6_dashboard.webp",
+        "Week 6: indicators on the Sheets dashboard"
+      ],
+      [
+        "assets/img/assignment-7/dashboard.webp",
+        "Week 7: classification dashboard"
+      ],
+      [
+        "assets/img/assignment-8/postman_after.webp",
+        "Week 8: all 75 Postman tests pass"
+      ],
+      [
+        "assets/img/assignment-10/analyzer.webp",
+        "Week 10: the AI Claim Analyzer"
+      ],
+      [
+        "assets/img/project/jachai-2026-dark.webp",
+        "13 December: the redesign, in dark mode"
+      ],
+      [
+        "assets/img/assignment-11/grounded-answer.webp",
+        "Week 11: an answer with its source"
+      ],
+      [
+        "assets/img/assignment-11/architecture.webp",
+        "Week 11: how the RAG checker works"
+      ],
+      [
+        "assets/img/assignment-12/injection-blocked.webp",
+        "Week 12: a prompt injection is ignored"
+      ],
+      ["assets/img/assignment-12/human-review.webp", "Week 12: a person makes the final decision"]
     ]
   },
 
@@ -2150,6 +3604,67 @@ window.PORTFOLIO = {
       title: "Security headers",
       body: "A static site still needs a Content Security Policy, X-Frame-Options and nosniff, and the fix itself must be tested: one directive broke WebKit and the policy blocked Netlify’s own badge script.",
       tags: ["CSP", "X-Frame-Options", "Netlify _headers"]
+    },
+    {
+      icon: "check",
+      title: "Finding and tracking bugs",
+      body: "A useful bug report has steps, an expected and an actual result, a severity and a screenshot. Reproduce it twice, then log it once, without duplicates.",
+      tags: [
+        "SQA",
+        "ClickUp",
+        "Severity vs priority"
+      ]
+    },
+    {
+      icon: "spark",
+      title: "Working with AI APIs",
+      body: "An AI API is a normal web API: a request, a response and a status code. The key stays on the server, the answer is asked for in JSON and checked again.",
+      tags: [
+        "Gemini API",
+        "JSON schema",
+        "Serverless",
+        "Error handling"
+      ]
+    },
+    {
+      icon: "data",
+      title: "Retrieval-augmented generation",
+      body: "Split documents into chunks, turn them into embeddings, find the closest ones and let the model answer only from those, with a citation.",
+      tags: [
+        "Embeddings",
+        "Vector search",
+        "Citations"
+      ]
+    },
+    {
+      icon: "shield",
+      title: "Assessing AI security",
+      body: "Test your own AI features for prompt injection, privacy, unsafe answers and abuse, rate each risk, fix the High ones and test again.",
+      tags: [
+        "OWASP LLM Top 10",
+        "Rate limiting",
+        "Data masking"
+      ]
+    },
+    {
+      icon: "users",
+      title: "Leading a team",
+      body: "As team lead of Group 5 for the inter-wing hackathon: split the work by wing, write a clear plan, keep minutes and set simple Git rules.",
+      tags: [
+        "Planning",
+        "Meeting minutes",
+        "GitHub"
+      ]
+    },
+    {
+      icon: "mail",
+      title: "Professional communication",
+      body: "From the email, LinkedIn and content writing sessions: a clear subject, a proper signature, an honest profile and text written for its reader.",
+      tags: [
+        "Email",
+        "LinkedIn",
+        "Content writing"
+      ]
     },
     {
       icon: "board",

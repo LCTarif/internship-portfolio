@@ -18,10 +18,10 @@ A week-by-week log of my internship: the classes, meetings and live shows I join
 | | |
 |---|---|
 | **Started** | 23 September 2026 |
-| **Covered so far** | Weeks 1–8 (months 1 and 2) |
-| **Activities logged** | 58 |
-| **Assignments delivered** | 8, each with its full report |
-| **Status** | In progress. Month 3 will be added next |
+| **Covered so far** | Weeks 1–12 (months 1 to 3) |
+| **Activities logged** | 92 |
+| **Assignments delivered** | 12, with 11 full reports to read |
+| **Status** | In progress, week 12 of 18 |
 
 ## Assignments
 
@@ -35,8 +35,19 @@ A week-by-week log of my internship: the classes, meetings and live shows I join
 | 6 | Fact-Check | AI and human verification | [PDF](assets/docs/assignment-6-report.pdf) |
 | 7 | Classify & Review | AI labels, human decisions | [PDF](assets/docs/assignment-7-report.pdf) |
 | 8 | Testing Tools | Postman, Playwright, k6 and OWASP ZAP | [PDF](assets/docs/assignment-8-report.pdf) |
+| 9 | SQA & Bug Tracking | Testing the YSSE Alumni Directory | Shared with YSSE only |
+| 10 | AI Claim Analyzer | Gemini API inside Jachai | [PDF](assets/docs/assignment-10-report.pdf) |
+| 11 | RAG Checker | Answers that cite their sources | [PDF](assets/docs/assignment-11-report.pdf) |
+| 12 | AI Security | Risk assessment of Jachai, with fixes | [PDF](assets/docs/assignment-12-report.pdf) |
 
-Assignments 5 to 8 build on one project, **Jachai**: [see its repository](https://github.com/LCTarif/jachai-ai-fake-news-hub).
+Assignments 5 to 8 and 10 to 12 build one project, **Jachai**: [open the live site](https://jachai-fact-check.vercel.app) or [see its repository](https://github.com/LCTarif/jachai-ai-fake-news-hub).
+
+## Recognition
+
+- **Top 41, Sociopreneurs Challenge 5.0**: my AgriCycle idea was selected in YSSE's social business competition
+- **Intern of the Month**, October 2026, IT Department
+- **Certificate of Participation**, Content Writing session, December 2026 ([PDF](assets/docs/certificate-content-writing-2026.pdf))
+- **Team Lead**, Group 5, YSSE INNOVATION 1.0 (inter-wing hackathon)
 
 ## Week by week
 
@@ -50,6 +61,10 @@ Assignments 5 to 8 build on one project, **Jachai**: [see its repository](https:
 | 6 | Human fact-checking & Google Sheets |
 | 7 | AI classification & human review |
 | 8 | Testing tools & web security |
+| 9 | SQA & bug tracking |
+| 10 | AI API integration |
+| 11 | RAG & source-backed answers |
+| 12 | AI security & team lead |
 
 ## Built with
 
