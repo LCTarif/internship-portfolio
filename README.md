@@ -7,9 +7,9 @@ Youth School for Social Entrepreneurs (YSSE)
 
 A week-by-week log of my internship: the classes, meetings and live shows I joined, and every assignment I delivered.
 
-[**Open the live site**](https://internshipportfoloi1.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/tariful-hoque-582321259/) · [GitHub](https://github.com/LCTarif)
+[**Open the live site**](https://tariful-internship-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tariful-hoque-582321259/) · [GitHub](https://github.com/LCTarif)
 
-<a href="https://internshipportfoloi1.netlify.app/"><img src="docs/preview.jpg" width="900" alt="Home page of the internship portfolio"></a>
+<a href="https://tariful-internship-portfolio.vercel.app/"><img src="docs/preview.jpg" width="900" alt="Home page of the internship portfolio"></a>
 
 </div>
 
