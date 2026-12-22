@@ -1981,8 +1981,8 @@
         h("p", { class: "award__k mono", text: c.kind }),
         h("h3", { text: c.title }),
         h("p", { class: "award__text", text: c.text }),
-        h("p", { class: "award__org", text: c.org + " · " + c.when + " · No. " + c.no }),
-        h("p", { class: "award__actions" }, h("a", { class: "btn btn--ghost btn--sm", href: c.pdf, target: "_blank", rel: "noopener" }, icon("file"), "Open the certificate", h("span", { class: "btn__meta", text: "PDF" }))))
+        h("p", { class: "award__org", text: c.org + " · " + c.when + (c.no ? " · No. " + c.no : "") }),
+        h("p", { class: "award__actions" }, h("a", { class: "btn btn--ghost btn--sm", href: c.pdf || c.image, target: "_blank", rel: "noopener" }, icon("file"), "Open the certificate", h("span", { class: "btn__meta", text: c.pdf ? "PDF" : "Image" }))))
     ));
   });
 

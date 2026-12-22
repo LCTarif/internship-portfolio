@@ -46,6 +46,7 @@ Assignments 5 to 8 and 10 to 12 build one project, **Jachai**: [open the live si
 
 - **Top 41, Sociopreneurs Challenge 5.0**: my AgriCycle idea was selected in YSSE's social business competition
 - **Intern of the Month**, October 2026, IT Department
+- **Certificate of Appreciation**, Beyond the Prompt: AI for Smarter Communication, December 2026 ([image](assets/img/certificates/beyond-the-prompt-2026.webp))
 - **Certificate of Participation**, Content Writing session, December 2026 ([PDF](assets/docs/certificate-content-writing-2026.pdf))
 - **Team Lead**, Group 5, YSSE INNOVATION 1.0 (inter-wing hackathon)
 

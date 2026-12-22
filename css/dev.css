@@ -674,7 +674,7 @@ strong { color: var(--text); }
 .award__actions { margin-top: 18px; }
 .award--cert .award__frame { max-width: 560px; }
 .award--cert .award__frame .thumb { aspect-ratio: 1287 / 910; }
-@media (min-width: 900px) { .award--cert { grid-template-columns: minmax(0, 560px) minmax(0, 1fr); } }
+@media (min-width: 900px) { .award--cert { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
 .toolkit-title { margin: 44px 0 18px; scroll-margin-top: calc(var(--header-h) + 20px); }
 #toolkitGrid .learn__tags { margin-top: 0; }
 .rules + .tiles, .sub-after + .shots, .table-wrap + .shots, .rules + .shots { margin-top: 20px; }

@@ -1184,11 +1184,16 @@ window.PORTFOLIO = {
       facts: [
         "Google Meet",
         "~164 participants",
-        "9:00–10:30 PM"
+        "9:00–10:30 PM",
+        "Certificate"
       ],
       image: "assets/img/journey/ai-smarter-communication.webp",
       alt: "Session plan slide in Bangla, from an AI introduction to effective prompting and responsible use",
-      caption: "The session plan (cropped to the shared slide)."
+      caption: "The session plan (cropped to the shared slide).",
+      link: {
+        href: "#certificates",
+        label: "See the certificate"
+      }
     },
     {
       week: 10,
@@ -3291,6 +3296,15 @@ window.PORTFOLIO = {
 
   // Certificates (image in assets/img/certificates, PDF in assets/docs)
   certificates: [
+    {
+      title: "Beyond the Prompt",
+      kind: "Certificate of Appreciation",
+      when: "Session held on 5 December 2026",
+      org: "Communication Department, YSSE",
+      image: "assets/img/certificates/beyond-the-prompt-2026.webp",
+      alt: "YSSE Certificate of Appreciation for Tariful Hoque, Beyond the Prompt: AI for Smarter Communication, 5 December 2026",
+      text: "For taking part in “Beyond the Prompt: AI for Smarter Communication”, a 1.5-hour learning session on practical uses of AI in communication."
+    },
     {
       title: "Content Writing",
       kind: "Certificate of Participation",
