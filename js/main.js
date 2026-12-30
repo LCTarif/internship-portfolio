@@ -2066,6 +2066,7 @@
   var heroCv = $("heroCv");
   heroCv.href = P.cv;
   heroCv.setAttribute("download", "Tariful_Hoque_CV_2026.pdf");
+  $("heroPortfolio").href = P.links.portfolio;
 
   [
     { icon: "globe", label: "Portfolio", value: bare(P.links.portfolio), href: P.links.portfolio },

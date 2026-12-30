@@ -103,7 +103,7 @@ Then open `http://localhost:8000`.
 
 | | |
 |---|---|
-| **Portfolio** | [myupdatedpersonalportfoloiwebsite.netlify.app](https://myupdatedpersonalportfoloiwebsite.netlify.app/) |
+| **Portfolio** | [tariful-portfolio.vercel.app](https://tariful-portfolio.vercel.app/) |
 | **GitHub** | [github.com/Majortarif](https://github.com/Majortarif) |
 | **Projects** | [github.com/LCTarif](https://github.com/LCTarif) |
 | **Team & hackathon** | [github.com/tariful-hoque-dev](https://github.com/tariful-hoque-dev) |

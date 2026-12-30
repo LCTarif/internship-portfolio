@@ -19,7 +19,7 @@ window.PORTFOLIO = {
       github: "https://github.com/Majortarif",
       github2: "https://github.com/LCTarif",
       github3: "https://github.com/tariful-hoque-dev",
-      portfolio: "https://myupdatedpersonalportfoloiwebsite.netlify.app/"
+      portfolio: "https://tariful-portfolio.vercel.app/"
     },
     cv: "assets/docs/Tariful_Hoque_CV_2026.pdf"
   },
