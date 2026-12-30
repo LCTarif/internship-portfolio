@@ -704,3 +704,25 @@ strong { color: var(--text); }
 .biz__cover img { display: block; width: 100%; height: auto; }
 .biz__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 @media (min-width: 900px) { .biz { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; } }
+
+/* ---------- right sidebar menu (computer screens) ---------- */
+.nav__i { display: none; }
+@media screen and (min-width: 1141px) {
+  html:root[data-theme] { --header-h: 8px; --side-w: 224px; }
+  body { padding-right: var(--side-w); }
+  .topbar {
+    position: fixed; top: 0; right: 0; bottom: 0; width: var(--side-w); height: auto;
+    border-bottom: 0; border-left: 1px solid var(--border); overflow-y: auto; scrollbar-width: thin;
+  }
+  .topbar__inner { display: flex; flex-direction: column; align-items: stretch; gap: 0; min-height: 100%; height: auto; max-width: none; padding: 22px 14px 16px; }
+  .brand { padding: 0 10px; margin-bottom: 22px; }
+  .nav { flex-direction: column; gap: 3px; }
+  .nav a { display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 12px; border-radius: 10px; font-size: 0.92rem; }
+  .nav a:hover { background: var(--surface-2); }
+  .nav a.is-active { background: var(--accent-soft); color: var(--text); }
+  .nav a.is-active::after { left: 0; right: auto; top: 11px; bottom: 11px; width: 3px; height: auto; transform: none; }
+  .nav__i { display: block; flex: none; width: 18px; height: 18px; color: var(--muted); transition: color .2s; }
+  .nav a:hover .nav__i, .nav a.is-active .nav__i { color: var(--accent-strong); }
+  .topbar__actions { justify-self: auto; justify-content: center; gap: 6px; margin: auto 0 0; padding-top: 16px; }
+}
+@media screen and (min-width: 1141px) and (max-width: 1399px) { .stack-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
