@@ -50,7 +50,7 @@ Assignments 5 to 8 and 10 to 13 build one project, **Jachai**: [open the live si
 - **Certificate of Appreciation**, Beyond the Prompt: AI for Smarter Communication, December 2026 ([image](assets/img/certificates/beyond-the-prompt-2026.webp))
 - **Certificate of Participation**, Content Writing session, December 2026 ([PDF](assets/docs/certificate-content-writing-2026.pdf))
 - **Final round, YSSE Sociopreneurs 5.0**: the AgriCycle pitch ([animated deck](https://github.com/LCTarif/internship-portfolio/releases/tag/agricycle-deck), 190 MB)
-- **Team Lead**, Group 5, YSSE INNOVATION 1.0 (inter-wing hackathon)
+- **Team Lead**, Group 5, YSSE INNOVATION 1.0 (inter-wing hackathon): **ResQNet**, a flood rescue app ([live project](https://resqnet-bd.vercel.app/), [slides](assets/docs/resqnet-presentation.pptx))
 
 ## Week by week
 

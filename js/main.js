@@ -1965,29 +1965,28 @@
   /* ---------------------------------------------------------
      Achievements + project
      --------------------------------------------------------- */
-  var HK = D.hackathon;
-  $("hack").appendChild(h("article", { class: "hack reveal" },
-    h("p", { class: "award__k mono", text: HK.kicker }),
-    h("h3", { text: HK.title }),
-    h("p", { class: "award__text", text: HK.text }),
-    h("dl", { class: "hack__facts" }, HK.facts.map(function (f) { return h("div", null, h("dt", { text: f[0] }), h("dd", { text: f[1] })); })),
-    HK.soon ? h("p", { class: "hack__soon" }, icon("clock"), h("span", { text: HK.soon })) : null
-  ));
-
-  var BZ = D.business;
-  BZ.slides.forEach(function (sl) { register("biz", { src: sl.src, alt: sl.caption, caption: sl.caption }); });
-  $("biz").appendChild(h("article", { class: "hack biz reveal" },
-    h("button", { class: "biz__cover", type: "button", "aria-label": "View the AgriCycle slides", onclick: function (ev) { openLightbox("biz", 0, ev.currentTarget); } },
-      h("img", { src: BZ.slides[0].src, alt: BZ.slides[0].caption, loading: "lazy", width: "1600", height: "900" })),
-    h("div", null,
-      h("p", { class: "award__k mono", text: BZ.kicker }),
-      h("h3", { text: BZ.title }),
-      h("p", { class: "award__text", text: BZ.text }),
-      h("div", { class: "biz__actions" },
-        h("button", { class: "btn btn--primary btn--sm", type: "button", onclick: function (ev) { openLightbox("biz", 0, ev.currentTarget); } },
-          icon("board"), "View slides", h("span", { class: "btn__meta", text: String(BZ.slides.length) })),
-        h("a", { class: "btn btn--ghost btn--sm", href: BZ.pptx }, icon("download"), "Animated PPTX", h("span", { class: "btn__meta", text: BZ.pptxSize }))))
-  ));
+  /** A card with a slide deck: cover, text, buttons and optional facts (hackathon and business competition). */
+  function deckCard(id, d) {
+    var open = function (ev) { openLightbox(id, 0, ev.currentTarget); };
+    d.slides.forEach(function (sl) { register(id, { src: sl.src, alt: sl.caption, caption: sl.caption }); });
+    $(id).appendChild(h("article", { class: "hack biz reveal" },
+      h("button", { class: "biz__cover", type: "button", "aria-label": "View the " + d.title + " slides", onclick: open },
+        h("img", { src: d.slides[0].src, alt: d.slides[0].caption, loading: "lazy", width: "1600", height: "900" })),
+      h("div", null,
+        h("p", { class: "award__k mono", text: d.kicker }),
+        h("h3", { text: d.title }),
+        h("p", { class: "award__text", text: d.text }),
+        h("div", { class: "biz__actions" },
+          d.live ? h("a", { class: "btn btn--primary btn--sm", href: d.live, target: "_blank", rel: "noopener" }, "Open the live project", icon("external")) : null,
+          h("button", { class: "btn " + (d.live ? "btn--ghost" : "btn--primary") + " btn--sm", type: "button", onclick: open },
+            icon("board"), "View slides", h("span", { class: "btn__meta", text: String(d.slides.length) })),
+          h("a", { class: "btn btn--ghost btn--sm", href: d.pptx, download: "" }, icon("download"), "Animated PPTX", h("span", { class: "btn__meta", text: d.pptxSize }))),
+        d.note ? h("p", { class: "muted small biz__note", text: d.note }) : null),
+      d.facts ? h("dl", { class: "hack__facts" }, d.facts.map(function (f) { return h("div", null, h("dt", { text: f[0] }), h("dd", { text: f[1] })); })) : null
+    ));
+  }
+  deckCard("hack", D.hackathon);
+  deckCard("biz", D.business);
 
   D.achievements.forEach(function (a) {
     $("awards").appendChild(h("article", { class: "award reveal" },

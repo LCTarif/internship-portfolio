@@ -3526,17 +3526,27 @@ window.PORTFOLIO = {
     { n: 13, title: "ML Check", sub: "Fake news models in Jachai", icon: "branch", color: "#c084fc" }
   ],
 
-  // Hackathon section. More blocks will be added here.
+  // Hackathon section
   hackathon: {
-    kicker: "Inter-wing hackathon · 23–25 December 2026",
-    title: "YSSE INNOVATION 1.0",
-    text: "I led Group 5, Team Unbeatable, in YSSE’s inter-wing hackathon.",
+    kicker: "YSSE INNOVATION 1.0 · Problem 04, DisasterTech",
+    title: "ResQNet",
+    text: "Flood rescue that keeps working when the network does not. I led Group 5, Team Unbeatable, and we built this app for Bangladesh in YSSE’s inter-wing hackathon.",
+    live: "https://resqnet-bd.vercel.app/",
+    note: "To try it, open Drill, the practice mode. Nothing there is real, so please do not send a test SOS outside it.",
     facts: [
-      ["Role", "Team Lead"],
-      ["Team", "Team Unbeatable (Group 5)"],
-      ["Organised by", "Youth School for Social Entrepreneurs (YSSE)"]
+      ["When", "23–25 December 2026"],
+      ["My role", "Team Lead, AI Integration & Cybersecurity"],
+      ["Team", "Team Unbeatable (Group 5), 5 members"]
     ],
-    soon: "The project and the full story will be added here soon."
+    slides: [
+      "Title", "Meet Group 5", "The problem statement", "August 2024: Feni went silent", "One SOS, three ways out",
+      "No login, just tap", "One app, three panels", "Saved first, then understood", "Who goes first?", "From Feni to 64 districts",
+      "It is live", "Test results", "We tried to break it", "What is real today, and what is next", "Thank you"
+    ].map(function (t, i) {
+      return { src: "assets/img/resqnet-deck/slide-" + (i < 9 ? "0" : "") + (i + 1) + ".webp", caption: "ResQNet · slide " + (i + 1) + " of 15 · " + t };
+    }),
+    pptx: "assets/docs/resqnet-presentation.pptx",
+    pptxSize: "3 MB"
   },
 
   // Business competition section. The PPTX is over GitHub's 100 MB file limit, so it is a release file.

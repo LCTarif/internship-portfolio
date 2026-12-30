@@ -694,21 +694,21 @@ strong { color: var(--text); }
 .hack__facts { display: grid; gap: 14px; margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--border); }
 .hack__facts dt { font-size: 0.82rem; color: var(--muted); }
 .hack__facts dd { margin: 4px 0 0; font-weight: 600; }
-.hack__soon { display: flex; align-items: center; gap: 10px; margin-top: 22px; color: var(--text-2); }
-.hack__soon .icon { flex: none; }
 @media (min-width: 900px) { .hack { padding: 36px; } .hack__facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; } }
 
 /* ---------- business competition section ---------- */
 .biz { display: grid; gap: 24px; align-items: center; }
 .biz__cover { display: block; padding: 0; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: var(--surface-2); cursor: zoom-in; }
 .biz__cover img { display: block; width: 100%; height: auto; }
+.biz__note { margin-top: 14px; max-width: 52ch; }
+.biz .hack__facts { grid-column: 1 / -1; margin-top: 4px; }
 .biz__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 @media (min-width: 900px) { .biz { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; } }
 
 /* ---------- right sidebar menu (computer screens) ---------- */
 .nav__i { display: none; }
 @media screen and (min-width: 1141px) {
-  html:root[data-theme] { --header-h: 8px; --side-w: 224px; }
+  html:root[data-theme] { --header-h: 8px; --side-w: 240px; }
   body { padding-right: var(--side-w); }
   .topbar {
     position: fixed; top: 0; right: 0; bottom: 0; width: var(--side-w); height: auto;
@@ -717,7 +717,7 @@ strong { color: var(--text); }
   .topbar__inner { display: flex; flex-direction: column; align-items: stretch; gap: 0; min-height: 100%; height: auto; max-width: none; padding: 22px 14px 16px; }
   .brand { padding: 0 10px; margin-bottom: 22px; }
   .nav { flex-direction: column; gap: 3px; }
-  .nav a { display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 12px; border-radius: 10px; font-size: 0.92rem; }
+  .nav a { white-space: nowrap; display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 12px; border-radius: 10px; font-size: 0.92rem; }
   .nav a:hover { background: var(--surface-2); }
   .nav a.is-active { background: var(--accent-soft); color: var(--text); }
   .nav a.is-active::after { left: 0; right: auto; top: 11px; bottom: 11px; width: 3px; height: auto; transform: none; }
