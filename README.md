@@ -77,7 +77,7 @@ HTML, CSS and vanilla JavaScript. There is no framework, build step or backend.
 ```text
 internship-portfolio/
 ├── index.html        page structure
-├── css/              style.css, dev.css (dark theme)
+├── css/              style.css, dev.css (dark theme), light.css (light theme)
 ├── js/
 │   ├── data.js       all content: weeks, activities, assignments
 │   └── main.js       rendering and interactions

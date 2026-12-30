@@ -20,9 +20,13 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
   <script>
-    // Mark JS as available. The site has one dark theme.
+    // Mark JS as available and set the saved theme before the first paint. Dark is the default.
     document.documentElement.classList.add("js");
-    document.documentElement.setAttribute("data-theme", "dark");
+    (function () {
+      var theme = "dark";
+      try { if (localStorage.getItem("internship-theme") === "light") theme = "light"; } catch (e) { /* storage blocked */ }
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,6 +34,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Bengali:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/dev.css">
+  <link rel="stylesheet" href="css/light.css">
 </head>
 <body>
   <!-- Icon sprite -->
@@ -97,6 +102,11 @@
         <a href="#contact"><svg class="icon nav__i" aria-hidden="true"><use href="#i-mail"/></svg>Contact</a>
       </nav>
       <div class="topbar__actions">
+        <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <span class="theme-btn__text" id="themeText">Light mode</span>
+        </button>
         <a class="icon-btn social" href="https://github.com/Majortarif" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="#i-github"/></svg></a>
         <a class="icon-btn social" href="https://www.linkedin.com/in/tariful-hoque-582321259/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="#i-linkedin"/></svg></a>
         <a class="icon-btn social" href="mailto:tarifulhoque347@gmail.com" aria-label="Email"><svg class="icon"><use href="#i-mail"/></svg></a>

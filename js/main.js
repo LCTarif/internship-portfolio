@@ -87,6 +87,23 @@
      --------------------------------------------------------- */
   var root = document.documentElement;
   var topbar = $("topbar");
+
+  // Dark / light switch. The choice is kept in localStorage; index.html applies it before the first paint.
+  var themeBtn = $("themeToggle");
+  function applyTheme(theme) {
+    var other = theme === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", theme);
+    themeBtn.setAttribute("aria-label", "Switch to " + other + " mode");
+    $("themeText").textContent = other === "light" ? "Light mode" : "Dark mode";
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#0a0d13" : "#f3f6fb");
+  }
+  applyTheme(root.getAttribute("data-theme") === "light" ? "light" : "dark");
+  themeBtn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try { localStorage.setItem("internship-theme", next); } catch (e) { /* storage blocked: lasts until reload */ }
+  });
+
   function onScroll() { topbar.classList.toggle("is-scrolled", window.scrollY > 8); }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
