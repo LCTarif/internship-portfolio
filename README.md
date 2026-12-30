@@ -7,7 +7,7 @@ Youth School for Social Entrepreneurs (YSSE)
 
 A week-by-week log of my internship: the classes, meetings and live shows I joined, and every assignment I delivered.
 
-[**Open the live site**](https://tariful-internship-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tariful-hoque-582321259/) · [GitHub](https://github.com/LCTarif)
+[**Open the live site**](https://tariful-internship-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tariful-hoque-582321259/) · [GitHub](https://github.com/Majortarif)
 
 <a href="https://tariful-internship-portfolio.vercel.app/"><img src="docs/preview.jpg" width="900" alt="Home page of the internship portfolio"></a>
 
@@ -49,6 +49,7 @@ Assignments 5 to 8 and 10 to 13 build one project, **Jachai**: [open the live si
 - **Intern of the Month**, October 2026, IT Department
 - **Certificate of Appreciation**, Beyond the Prompt: AI for Smarter Communication, December 2026 ([image](assets/img/certificates/beyond-the-prompt-2026.webp))
 - **Certificate of Participation**, Content Writing session, December 2026 ([PDF](assets/docs/certificate-content-writing-2026.pdf))
+- **Final round, YSSE Sociopreneurs 5.0**: the AgriCycle pitch ([animated deck](https://github.com/LCTarif/internship-portfolio/releases/tag/agricycle-deck), 190 MB)
 - **Team Lead**, Group 5, YSSE INNOVATION 1.0 (inter-wing hackathon)
 
 ## Week by week
@@ -97,6 +98,17 @@ python -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
+
+## Contact
+
+| | |
+|---|---|
+| **Portfolio** | [myupdatedpersonalportfoloiwebsite.netlify.app](https://myupdatedpersonalportfoloiwebsite.netlify.app/) |
+| **GitHub** | [github.com/Majortarif](https://github.com/Majortarif) |
+| **Projects** | [github.com/LCTarif](https://github.com/LCTarif) |
+| **Team & hackathon** | [github.com/tariful-hoque-dev](https://github.com/tariful-hoque-dev) |
+| **Email** | tarifulhoque347@gmail.com |
+| **LinkedIn** | [tariful-hoque-582321259](https://www.linkedin.com/in/tariful-hoque-582321259/) |
 
 ---
 

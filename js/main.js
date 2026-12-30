@@ -1974,6 +1974,21 @@
     HK.soon ? h("p", { class: "hack__soon" }, icon("clock"), h("span", { text: HK.soon })) : null
   ));
 
+  var BZ = D.business;
+  BZ.slides.forEach(function (sl) { register("biz", { src: sl.src, alt: sl.caption, caption: sl.caption }); });
+  $("biz").appendChild(h("article", { class: "hack biz reveal" },
+    h("button", { class: "biz__cover", type: "button", "aria-label": "View the AgriCycle slides", onclick: function (ev) { openLightbox("biz", 0, ev.currentTarget); } },
+      h("img", { src: BZ.slides[0].src, alt: BZ.slides[0].caption, loading: "lazy", width: "1600", height: "900" })),
+    h("div", null,
+      h("p", { class: "award__k mono", text: BZ.kicker }),
+      h("h3", { text: BZ.title }),
+      h("p", { class: "award__text", text: BZ.text }),
+      h("div", { class: "biz__actions" },
+        h("button", { class: "btn btn--primary btn--sm", type: "button", onclick: function (ev) { openLightbox("biz", 0, ev.currentTarget); } },
+          icon("board"), "View slides", h("span", { class: "btn__meta", text: String(BZ.slides.length) })),
+        h("a", { class: "btn btn--ghost btn--sm", href: BZ.pptx }, icon("download"), "Animated PPTX", h("span", { class: "btn__meta", text: BZ.pptxSize }))))
+  ));
+
   D.achievements.forEach(function (a) {
     $("awards").appendChild(h("article", { class: "award reveal" },
       h("figure", { class: "award__frame" }, thumb("awards", a.image, a.alt, a.title + ", " + a.when)),
@@ -2054,11 +2069,12 @@
   heroCv.setAttribute("download", "Tariful_Hoque_CV_2026.pdf");
 
   [
-    { icon: "globe", label: "Main portfolio", value: bare(P.links.portfolio), href: P.links.portfolio },
-    { icon: "linkedin", label: "LinkedIn", value: bare(P.links.linkedin), href: P.links.linkedin },
+    { icon: "globe", label: "Portfolio", value: bare(P.links.portfolio), href: P.links.portfolio },
     { icon: "github", label: "GitHub", value: bare(P.links.github), href: P.links.github },
-    { icon: "github", label: "GitHub", value: bare(P.links.github2), href: P.links.github2 },
+    { icon: "github", label: "Projects", value: bare(P.links.github2), href: P.links.github2 },
+    { icon: "users", label: "Team & hackathon", value: bare(P.links.github3), href: P.links.github3 },
     { icon: "mail", label: "Email", value: P.email, href: "mailto:" + P.email },
+    { icon: "linkedin", label: "LinkedIn", value: bare(P.links.linkedin), href: P.links.linkedin },
     { icon: "download", label: "My CV", value: "Tariful_Hoque_CV_2026.pdf", href: P.cv, download: true }
   ].forEach(function (c) {
     var ext = c.href.indexOf("http") === 0;
@@ -2121,6 +2137,6 @@
         links.forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("href") === "#" + en.target.id); });
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
-    ["top", "about", "journey", "assignment", "hackathon", "achievements", "certificates", "projects", "learnings", "contact"].forEach(function (id) { spy.observe($(id)); });
+    ["top", "about", "journey", "assignment", "hackathon", "business", "achievements", "certificates", "projects", "learnings", "contact"].forEach(function (id) { spy.observe($(id)); });
   }
 })();

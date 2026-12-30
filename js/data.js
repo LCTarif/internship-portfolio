@@ -18,6 +18,7 @@ window.PORTFOLIO = {
       linkedin: "https://www.linkedin.com/in/tariful-hoque-582321259/",
       github: "https://github.com/Majortarif",
       github2: "https://github.com/LCTarif",
+      github3: "https://github.com/tariful-hoque-dev",
       portfolio: "https://myupdatedpersonalportfoloiwebsite.netlify.app/"
     },
     cv: "assets/docs/Tariful_Hoque_CV_2026.pdf"
@@ -3536,6 +3537,21 @@ window.PORTFOLIO = {
       ["Organised by", "Youth School for Social Entrepreneurs (YSSE)"]
     ],
     soon: "The project and the full story will be added here soon."
+  },
+
+  // Business competition section. The PPTX is over GitHub's 100 MB file limit, so it is a release file.
+  business: {
+    kicker: "YSSE Sociopreneurs 5.0 · Final round",
+    title: "AgriCycle",
+    text: "Sell the crop. Sell the straw. One pickup. My pitch for a service that takes a farmer’s crop to shops and the straw to compost units in one trip.",
+    slides: [
+      "Title", "The problem", "The idea", "The market", "The business model",
+      "Where to start: Bogura", "Three-year projection", "Impact targets", "Six-month pilot plan", "The ask"
+    ].map(function (t, i) {
+      return { src: "assets/img/agricycle-final/slide-" + (i < 9 ? "0" : "") + (i + 1) + ".webp", caption: "AgriCycle · slide " + (i + 1) + " of 10 · " + t };
+    }),
+    pptx: "https://github.com/LCTarif/internship-portfolio/releases/download/agricycle-deck/AgriCycle_Final_Animated.pptx",
+    pptxSize: "190 MB"
   },
 
   // Achievements
