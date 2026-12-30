@@ -39,7 +39,8 @@ window.PORTFOLIO = {
     { n: 9, title: "SQA & bug tracking" },
     { n: 10, title: "AI API integration" },
     { n: 11, title: "RAG & source-backed answers" },
-    { n: 12, title: "AI security & team lead" }
+    { n: 12, title: "AI security & team lead" },
+    { n: 13, title: "Machine learning for fake news" }
   ],
 
   // type must be one of: training | session | live | meeting | task
@@ -1487,6 +1488,71 @@ window.PORTFOLIO = {
       caption: "A prompt injection attempt, ignored and flagged.",
       link: {
         href: "#a12",
+        label: "Read the full write-up"
+      }
+    },
+    {
+      week: 13,
+      date: "2026-12-29",
+      type: "meeting",
+      title: "YSSE general meeting",
+      summary: "A general meeting of the whole YSSE team on Google Meet, with more than 330 members in the call.",
+      facts: [
+        "Google Meet",
+        "334 in the call",
+        "9:07 PM"
+      ],
+      image: "assets/img/journey/general-meeting-dec29.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 13,
+      date: "2026-12-29",
+      type: "meeting",
+      title: "Wing meeting: start of month four",
+      summary: "Weekly wing meeting with Tanisha Chowdhury, in the week of the machine learning task.",
+      facts: [
+        "Google Meet",
+        "5 in the call",
+        "10:32 PM"
+      ],
+      image: "assets/img/journey/wing-meeting-week13.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 13,
+      date: "2026-12-30",
+      type: "meeting",
+      title: "IT departmental meeting",
+      summary: "Online IT Department meeting at the end of the year.",
+      facts: [
+        "Google Meet",
+        "~41 participants",
+        "9:14 PM"
+      ],
+      image: "assets/img/journey/departmental-meeting-week13.webp",
+      alt: "Google Meet grid with Tariful Hoque's tile visible and other participants blurred",
+      caption: "Other participants are blurred for privacy."
+    },
+    {
+      week: 13,
+      date: "2026-12-31",
+      type: "task",
+      title: "Assignment 13: ML-Based Fake News Detection",
+      summary: "Trained a Bangla and an English model, put them inside Jachai as a new ML Check page, and tested them on real claims. The main result is honest: the model is a warning light, not a judge.",
+      facts: [
+        "Live in Jachai",
+        "2 models",
+        "40 real cases",
+        "46 stress cases"
+      ],
+      image: "assets/img/assignment-13/ml-check.webp",
+      alt: "The ML Check page in Jachai with the notice: This is not proof",
+      caption: "The new ML Check page.",
+      link: {
+        href: "#a13",
         label: "Read the full write-up"
       }
     }
@@ -3195,6 +3261,196 @@ window.PORTFOLIO = {
           ]
         ]
       ]
+    },
+    {
+      n: 13,
+      title: "Week 13: ML-Based Fake News Detection",
+      subtitle: "Training, testing and adding a machine learning model to Jachai, and finding out where it fails",
+      by: "Built by",
+      pick: "ML Fake News Detection",
+      meta: "Week 13 · 2 models · 86 test cases",
+      tools: [
+        "scikit-learn",
+        "Gemini",
+        "Playwright"
+      ],
+      links: [
+        {
+          label: "Open ML Check",
+          href: "https://jachai-fact-check.vercel.app/#/ml"
+        }
+      ],
+      tabs: [
+        [
+          "What I built",
+          [
+            {
+              lead: "Can a machine learning model tell real news from fake news well enough to help people in Bangladesh? I trained one model for Bangla and one for English and put them inside Jachai as a page called ML Check. It says Real, Fake or Uncertain, and a person makes the final decision."
+            },
+            {
+              tiles: [
+                [
+                  "26,924",
+                  "training and internal test rows",
+                  "19,998 English, 6,926 Bangla"
+                ],
+                [
+                  "4",
+                  "model types compared",
+                  "Logistic Regression was chosen"
+                ],
+                [
+                  "0",
+                  "stories shared",
+                  "between training and test files"
+                ],
+                [
+                  "7",
+                  "features on the page",
+                  "from warnings to human review"
+                ]
+              ]
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-13/ml-check.webp",
+                  "The ML Check page. The check runs in the visitor’s own browser"
+                ],
+                [
+                  "assets/img/assignment-13/answer-and-evidence.webp",
+                  "A false dengue cure: the model is unsure, and the evidence panel cites the WHO"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Model results",
+          [
+            {
+              head: "Accuracy of the current version, when it must choose Real or Fake",
+              first: 1,
+              table: [
+                [
+                  "Test",
+                  "Text",
+                  "Accuracy"
+                ],
+                [
+                  "Bangla, internal test",
+                  "Full article",
+                  "92.9%"
+                ],
+                [
+                  "Bangla news of 2025, never seen",
+                  "Full article",
+                  "91.0%"
+                ],
+                [
+                  "Bangla news of 2025, never seen",
+                  "Headline only",
+                  "64.7%"
+                ],
+                [
+                  "English, internal test",
+                  "Full article",
+                  "88.5%"
+                ],
+                [
+                  "English short claims, new source",
+                  "Claim only",
+                  "49.3%"
+                ]
+              ]
+            },
+            {
+              note: "Full Bangla articles work well. Headlines are much harder, and English on a new source is no better than a coin toss, so English answers are marked as experimental on the site."
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-13/performance.webp",
+                  "The performance page shows the weak results too"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Real-world test",
+          [
+            {
+              head: "The same claims, before and after the fixes",
+              first: 1,
+              table: [
+                [
+                  "Test",
+                  "Correct",
+                  "Mistakes",
+                  "Held back"
+                ],
+                [
+                  "40 real cases, first version",
+                  "17",
+                  "12",
+                  "11"
+                ],
+                [
+                  "40 real cases, current version",
+                  "21",
+                  "2",
+                  "17"
+                ],
+                [
+                  "46 stress cases, first version",
+                  "14",
+                  "16",
+                  "16"
+                ],
+                [
+                  "46 stress cases, current version",
+                  "19",
+                  "4",
+                  "23"
+                ]
+              ]
+            },
+            {
+              note: "The model did not become smarter. It answers less often: a text under 20 words never gets “Real” now, and names of parties, leaders and religious groups are hidden from it. The short-text rule was made after seeing these cases, so part of the drop is expected."
+            },
+            {
+              shots: [
+                [
+                  "assets/img/assignment-13/verdict-blocked.webp",
+                  "A verdict is blocked until a person gives a name and a method"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "Lessons",
+          [
+            {
+              head: "What I took away",
+              first: 1,
+              rules: [
+                "“Real” is the most dangerous answer. In the first test, 11 of 15 “Real” answers were wrong.",
+                "The model knows writing style and sources, not truth. A false story in a calm news style looks real to it.",
+                "A good score on the dataset says little about real claims, so test on both.",
+                "Saying “Uncertain” is better than a confident mistake."
+              ]
+            },
+            {
+              quote: "It can help as a warning light. It cannot decide what is true."
+            },
+            {
+              note: "Limits: an AI assistant suggested the conclusions for the test cases and I confirmed them, so an independent second reviewer is still needed. Real phones and Firefox are not tested yet."
+            }
+          ]
+        ]
+      ]
     }
   ],
 
@@ -3239,7 +3495,7 @@ window.PORTFOLIO = {
     { icon: "terminal", title: "Languages", items: ["Python", "JavaScript", "TypeScript", "SQL", "C", "HTML5", "CSS"] },
     { icon: "compare", title: "Frontend", items: ["React", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "Chart.js", "Leaflet", "PWA", "Web Speech API", "i18n (Bangla + English)"] },
     { icon: "data", title: "Backend and database", items: ["Node.js", "Netlify Functions", "Vercel Functions", "Supabase", "PostgreSQL", "Row Level Security", "FastAPI", "REST APIs"] },
-    { icon: "branch", title: "Machine learning and data", items: ["scikit-learn", "Random Forest", "LightGBM", "KNN", "SVM", "pandas", "NumPy", "FAISS", "Jupyter", "Open-Meteo API"] },
+    { icon: "branch", title: "Machine learning and data", items: ["scikit-learn", "TF-IDF", "Logistic Regression", "Naive Bayes", "Random Forest", "LightGBM", "KNN", "SVM", "pandas", "NumPy", "FAISS", "Jupyter", "Open-Meteo API"] },
     { icon: "file", title: "Automation and data ops", items: ["Google Sheets", "Google Forms", "Apps Script", "Data Studio (Looker Studio)", "AppSheet", "Make"] },
     { icon: "check", title: "Testing and QA", items: ["Postman", "Newman", "Playwright", "k6", "Lighthouse", "axe-core", "Vitest", "Chrome DevTools", "ClickUp", "JobSim"] },
     { icon: "shield", title: "Security", items: ["OWASP ZAP", "sqlmap", "curl", "OWASP LLM Top 10", "Prompt-injection testing", "Rate limiting", "Input validation", "Secret management", "2FA"] },
@@ -3265,8 +3521,22 @@ window.PORTFOLIO = {
     { n: 9, title: "SQA & Bug Tracking", sub: "YSSE Alumni Directory", icon: "check", color: "#facc15" },
     { n: 10, title: "AI Claim Analyzer", sub: "Gemini API in Jachai", icon: "spark", color: "#60a5fa" },
     { n: 11, title: "RAG Checker", sub: "Answers with sources", icon: "data", color: "#34d399" },
-    { n: 12, title: "AI Security", sub: "15 risks · 4 High fixed", icon: "lock", color: "#fb7185" }
+    { n: 12, title: "AI Security", sub: "15 risks · 4 High fixed", icon: "lock", color: "#fb7185" },
+    { n: 13, title: "ML Check", sub: "Fake news models in Jachai", icon: "branch", color: "#c084fc" }
   ],
+
+  // Hackathon section. More blocks will be added here.
+  hackathon: {
+    kicker: "Inter-wing hackathon · 23–25 December 2026",
+    title: "YSSE INNOVATION 1.0",
+    text: "I led Group 5, Team Unbeatable, in YSSE’s inter-wing hackathon.",
+    facts: [
+      ["Role", "Team Lead"],
+      ["Team", "Team Unbeatable (Group 5)"],
+      ["Organised by", "Youth School for Social Entrepreneurs (YSSE)"]
+    ],
+    soon: "The project and the full story will be added here soon."
+  },
 
   // Achievements
   achievements: [
@@ -3321,9 +3591,9 @@ window.PORTFOLIO = {
   // Projects built during the internship. weeks: [when, title, text, "#assignment" or null]
   project: {
     name: "Jachai (যাচাই)",
-    kicker: "Assignments 05 to 12 · November – December 2026",
+    kicker: "Assignments 05 to 13 · November – December 2026",
     tagline: "From an idea about AI mistakes to a live AI fact-checking platform",
-    text: "Jachai, the Bengali word for “verify”, is the project that runs through my internship. It began in Week 5 as a table of AI claims checked by hand. Each week added one layer: real news, classification, testing, an AI API, sources, bug fixes and security. In every version the AI only suggests; a person decides.",
+    text: "Jachai, the Bengali word for “verify”, is the project that runs through my internship. It began in Week 5 as a table of AI claims checked by hand. Each week added one layer: real news, classification, testing, an AI API, sources, bug fixes, security and a trained model. In every version the AI only suggests; a person decides.",
     weeks: [
       [
         "Week 5",
@@ -3376,8 +3646,14 @@ window.PORTFOLIO = {
       [
         "Week 12",
         "9. Assessed its AI security",
-        "10/10 prompt injections blocked, 15 risks recorded and all 4 High risks fixed on 22 December. This is the final version, live on Vercel.",
+        "10/10 prompt injections blocked, 15 risks recorded and all 4 High risks fixed on 22 December.",
         "#a12"
+      ],
+      [
+        "Week 13",
+        "10. Trained its own ML model",
+        "ML Check: a Bangla and an English model that say Real, Fake or Uncertain, tested on 40 real and 46 stress cases. This is the current version, live on Vercel.",
+        "#a13"
       ]
     ],
     stack: [
@@ -3421,7 +3697,7 @@ window.PORTFOLIO = {
     ],
     links: [
       {
-        label: "Open Jachai (final version)",
+        label: "Open Jachai (current version)",
         href: "https://jachai-fact-check.vercel.app",
         meta: "Vercel"
       },
@@ -3462,7 +3738,7 @@ window.PORTFOLIO = {
       }
     ],
     image: "assets/img/project/jachai-2026.webp",
-    imageCaption: "The final Jachai site: the verification dashboard",
+    imageCaption: "The Jachai site: the verification dashboard",
     gallery: [
       [
         "assets/img/project/jachai-web-app.webp",
@@ -3500,7 +3776,8 @@ window.PORTFOLIO = {
         "assets/img/assignment-12/injection-blocked.webp",
         "Week 12: a prompt injection is ignored"
       ],
-      ["assets/img/assignment-12/human-review.webp", "Week 12: a person makes the final decision"]
+      ["assets/img/assignment-12/human-review.webp", "Week 12: a person makes the final decision"],
+      ["assets/img/assignment-13/answer-and-evidence.webp", "Week 13: the ML model next to the evidence"]
     ]
   },
 
@@ -3658,6 +3935,17 @@ window.PORTFOLIO = {
         "OWASP LLM Top 10",
         "Rate limiting",
         "Data masking"
+      ]
+    },
+    {
+      icon: "branch",
+      title: "Machine learning in the real world",
+      body: "Clean the data, keep test news apart from training, compare several models, then try real claims. A high score on the dataset did not mean the model could judge a headline.",
+      tags: [
+        "scikit-learn",
+        "TF-IDF",
+        "Data leakage",
+        "Error analysis"
       ]
     },
     {

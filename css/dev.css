@@ -261,7 +261,7 @@ strong { color: var(--text); }
 
 /* ---------- journey ---------- */
 .weekbar { display: flex; justify-content: flex-start; gap: 8px; margin: -10px 0 34px; padding: 4px 2px 8px; overflow-x: auto; scrollbar-width: thin; }
-@media (min-width: 900px) { .weekbar { justify-content: center; } }
+@media (min-width: 900px) { .weekbar { justify-content: safe center; } }
 .weekbar__btn {
   flex: 0 0 auto; display: grid; grid-template-columns: auto auto; column-gap: 10px; align-items: baseline; text-align: left;
   min-width: 104px; min-height: 52px; padding: 8px 14px; border-radius: 12px; cursor: pointer; color: var(--text-2);
@@ -686,4 +686,15 @@ strong { color: var(--text); }
 }
 @media (min-width: 1000px) { .project__gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .brand__text { white-space: nowrap; }
-@media (min-width: 1061px) and (max-width: 1240px) { .nav { gap: 0; } .nav a { font-size: 0.92rem; padding-inline: 9px; } }
+@media (min-width: 1061px) and (max-width: 1290px) { .nav { gap: 0; } .nav a { font-size: 0.86rem; padding-inline: 6px; } }
+
+/* ---------- hackathon section ---------- */
+.hack { padding: 26px 22px; border-radius: 20px; background: linear-gradient(135deg, rgba(251, 191, 36, 0.07), transparent 45%), var(--surface); border: 1px solid var(--border); }
+.hack h3 { margin-top: 16px; font: 800 clamp(2rem, 5.4vw, 3.4rem)/1.05 var(--font-display); letter-spacing: -0.035em; }
+.hack__facts { display: grid; gap: 14px; margin: 24px 0 0; padding-top: 20px; border-top: 1px solid var(--border); }
+.hack__facts dt { font-size: 0.82rem; color: var(--muted); }
+.hack__facts dd { margin: 4px 0 0; font-weight: 600; }
+.hack__soon { display: flex; align-items: center; gap: 10px; margin-top: 22px; color: var(--text-2); }
+.hack__soon .icon { flex: none; }
+@media (min-width: 900px) { .hack { padding: 36px; } .hack__facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; } }
+@media (min-width: 1291px) { .nav { gap: 0; } .nav a { padding-inline: 9px; } }

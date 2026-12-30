@@ -381,6 +381,10 @@
   timeline.parentNode.insertBefore(weekBar, timeline);
   timeline.parentNode.insertBefore(weekNote, timeline);
   refreshJourney();
+  // Start with the latest week in view.
+  function showLatestWeek() { weekBar.scrollLeft = weekBar.scrollWidth; }
+  showLatestWeek();
+  window.addEventListener("load", showLatestWeek);
 
   /* ---------------------------------------------------------
      Assignment header + tabs
@@ -457,7 +461,7 @@
         h("div", { class: "assign-hero__copy" },
           h("p", { class: "mono assign-hero__kicker", text: P.wing + " · Assignment " + num }),
           h("h3", { text: a.title }),
-          h("p", { class: "assign-hero__sub", text: a.subtitle + " · Submitted by " + P.name + ", " + P.role })),
+          h("p", { class: "assign-hero__sub", text: a.subtitle + " · " + (a.by || "Submitted by") + " " + P.name + ", " + P.role })),
         h("div", { class: "assign-hero__actions" },
           a.report ? h("a", { class: "btn btn--primary", href: a.report, target: "_blank", rel: "noopener" }, icon("file"), " Read the report ", h("span", { class: "btn__meta", text: "PDF" })) : null,
           a.links.map(function (l) { return h("a", { class: "btn btn--ghost", href: l.href, target: "_blank", rel: "noopener" }, l.label + " ", icon("external")); }))),
@@ -1961,6 +1965,15 @@
   /* ---------------------------------------------------------
      Achievements + project
      --------------------------------------------------------- */
+  var HK = D.hackathon;
+  $("hack").appendChild(h("article", { class: "hack reveal" },
+    h("p", { class: "award__k mono", text: HK.kicker }),
+    h("h3", { text: HK.title }),
+    h("p", { class: "award__text", text: HK.text }),
+    h("dl", { class: "hack__facts" }, HK.facts.map(function (f) { return h("div", null, h("dt", { text: f[0] }), h("dd", { text: f[1] })); })),
+    HK.soon ? h("p", { class: "hack__soon" }, icon("clock"), h("span", { text: HK.soon })) : null
+  ));
+
   D.achievements.forEach(function (a) {
     $("awards").appendChild(h("article", { class: "award reveal" },
       h("figure", { class: "award__frame" }, thumb("awards", a.image, a.alt, a.title + ", " + a.when)),
@@ -2108,6 +2121,6 @@
         links.forEach(function (a) { a.classList.toggle("is-active", a.getAttribute("href") === "#" + en.target.id); });
       });
     }, { rootMargin: "-45% 0px -50% 0px" });
-    ["top", "about", "journey", "assignment", "achievements", "certificates", "projects", "learnings", "contact"].forEach(function (id) { spy.observe($(id)); });
+    ["top", "about", "journey", "assignment", "hackathon", "achievements", "certificates", "projects", "learnings", "contact"].forEach(function (id) { spy.observe($(id)); });
   }
 })();
