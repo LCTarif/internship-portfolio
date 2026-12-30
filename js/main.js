@@ -2073,6 +2073,8 @@
     { icon: "github", label: "GitHub", value: bare(P.links.github), href: P.links.github },
     { icon: "github", label: "Projects", value: bare(P.links.github2), href: P.links.github2 },
     { icon: "users", label: "Team & hackathon", value: bare(P.links.github3), href: P.links.github3 },
+    { icon: "phone", label: "Contact 01", value: P.phones[0], href: "tel:" + P.phones[0].replace(/[^+\d]/g, "") },
+    { icon: "phone", label: "Contact 02", value: P.phones[1], href: "tel:" + P.phones[1].replace(/[^+\d]/g, "") },
     { icon: "mail", label: "Email", value: P.email, href: "mailto:" + P.email },
     { icon: "linkedin", label: "LinkedIn", value: bare(P.links.linkedin), href: P.links.linkedin },
     { icon: "download", label: "My CV", value: "Tariful_Hoque_CV_2026.pdf", href: P.cv, download: true }

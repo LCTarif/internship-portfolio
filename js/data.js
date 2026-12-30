@@ -14,6 +14,7 @@ window.PORTFOLIO = {
     started: "2026-09-23",
     photo: "assets/img/portrait.webp",
     email: "tarifulhoque347@gmail.com",
+    phones: ["+880 1410-557842", "+880 1725-578425"],
     links: {
       linkedin: "https://www.linkedin.com/in/tariful-hoque-582321259/",
       github: "https://github.com/Majortarif",
